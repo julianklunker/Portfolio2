@@ -25,6 +25,7 @@
           <li><a href="index.html#about">About</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="certifications.html" aria-current="page">Certifications</a></li>
+          <li><a href="experience.html">Experience</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
@@ -44,52 +45,120 @@
         Formal recognition of technical skills, professional methodologies, and academic contributions.
       </p>
 
+      <!--
+        Certificate images: save the following files to src/assets/images/
+          cert-scrum-psm1.jpg      — screenshot of Scrum.org PSM I certificate
+          cert-aau-prolab.jpg      — screenshot of AAU ProLab certificate
+          cert-ida-leadership.jpg  — screenshot of IDA Leadership certificate
+        The onerror fallback shows the emoji icon if the file is not yet placed.
+      -->
+
       <!-- Certificate cards — ADD NEW CERTIFICATE CARDS INSIDE THIS DIV -->
       <div class="cards-grid" style="grid-template-columns: 1fr;">
 
+        <!-- PSM I — Professional Scrum Master I -->
+        <article class="glass-card cert-card" data-animate="fade-up">
+          <div class="cert-card__image-wrap">
+            <img
+              src="assets/images/cert-scrum-psm1.jpg"
+              alt="Professional Scrum Master I certificate from Scrum.org awarded to Julian Zachar-Fink"
+              class="cert-card__image"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="cert-card__image-placeholder" style="display:none;" aria-hidden="true">📋</div>
+          </div>
+          <div class="cert-card__body">
+            <div class="cert-card__icon" aria-hidden="true">📋</div>
+            <div class="cert-card__content">
+              <p class="cert-card__issuer">Scrum.org</p>
+              <h3 class="cert-card__title">Professional Scrum Master I (PSM I)</h3>
+              <p class="cert-card__desc">
+                Demonstrated a fundamental level of Scrum mastery including the concepts of
+                applying Scrum, and a proven understanding of Scrum as described in the Scrum
+                Guide. Consistent use of Scrum terminology and approach confirmed.
+              </p>
+              <p class="cert-card__meta">
+                Issued: February 15, 2026 ·
+                <a href="https://scrum.org/certificates/1296470" target="_blank" rel="noopener noreferrer"
+                   style="color: var(--color-accent); text-decoration: underline;">
+                  Verify certificate
+                </a>
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- AAU ProLab -->
+        <article class="glass-card cert-card" data-animate="fade-up">
+          <div class="cert-card__image-wrap">
+            <img
+              src="assets/images/cert-aau-prolab.jpg"
+              alt="AAU ProLab Days certificate awarded to Julian Zachar-Fink by Aalborg University"
+              class="cert-card__image"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="cert-card__image-placeholder" style="display:none;" aria-hidden="true">🎓</div>
+          </div>
+          <div class="cert-card__body">
+            <div class="cert-card__icon" aria-hidden="true">🎓</div>
+            <div class="cert-card__content">
+              <p class="cert-card__issuer">Aalborg University · UCPBL · UNESCO</p>
+              <h3 class="cert-card__title">AAU ProLab — Systems Innovation for Complex Problem-Solving</h3>
+              <p class="cert-card__desc">
+                Completed the AAU ProLab Days on the theme <em>Samarbejde på tværs af fagligheder /
+                Systems innovation for complex problem-solving</em>. Developed transversal
+                professional skills including problem and project design, communication, and
+                metacognitive competencies within an interdisciplinary setting. Issued by the
+                Centre for Problem-Based Learning in Engineering Science and Sustainability (UCPBL).
+              </p>
+              <p class="cert-card__meta">Issued: March 13, 2026</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- IDA Leadership Course -->
+        <article class="glass-card cert-card" data-animate="fade-up">
+          <div class="cert-card__image-wrap">
+            <img
+              src="assets/images/cert-ida-leadership.jpg"
+              alt="Certificate of participation in Leadership Course at IDA awarded to Julian Zachar-Fink"
+              class="cert-card__image"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="cert-card__image-placeholder" style="display:none;" aria-hidden="true">🏆</div>
+          </div>
+          <div class="cert-card__body">
+            <div class="cert-card__icon" aria-hidden="true">🏆</div>
+            <div class="cert-card__content">
+              <p class="cert-card__issuer">IDA · BusinessGuides</p>
+              <h3 class="cert-card__title">Leadership Course at IDA</h3>
+              <p class="cert-card__desc">
+                Completed a 16-hour leadership course at IDA (Ingeniørforeningen i Danmark)
+                consisting of 4 modules of 4 hours each. Topics included leadership vs.
+                management, DISC profiling, social and emotional intelligence, situational
+                leadership (SL2), team development (Tuckman), communication frameworks,
+                and value creation in leadership. Facilitated in collaboration with Poul-Erik
+                Pedersen, Executive Management Consultants, BusinessGuides.
+              </p>
+              <p class="cert-card__meta">Completed: April 2024</p>
+            </div>
+          </div>
+        </article>
+
         <!-- Harvard CS50P -->
         <article class="glass-card cert-card" data-animate="fade-up">
-          <div class="cert-card__icon" aria-hidden="true">🎓</div>
-          <div class="cert-card__content">
-            <p class="cert-card__issuer">Harvard University</p>
-            <h3 class="cert-card__title">CS50P — Introduction to Programming with Python</h3>
-            <p class="cert-card__desc">
-              Completed Harvard's rigorous introduction to Python programming, covering data
-              structures, algorithms, unit testing, and clean code practices with a focus on
-              structured problem solving.
-            </p>
-            <p class="cert-card__meta">Issued: 2022</p>
-          </div>
-        </article>
-
-        <!-- PLACEHOLDER: Scrum Certificate -->
-        <article class="glass-card cert-card" data-animate="fade-up">
-          <div class="cert-card__icon" aria-hidden="true">📋</div>
-          <div class="cert-card__content">
-            <!-- TODO: fill in — update issuer, year, and description when certificate is received -->
-            <p class="cert-card__issuer"><!-- TODO: fill in issuer --></p>
-            <h3 class="cert-card__title">Scrum Certificate</h3>
-            <p class="cert-card__desc">
-              Certified in Scrum agile methodology, covering sprint planning, backlog management,
-              and cross-functional team collaboration.
-              <!-- TODO: fill in — update with specific cert details -->
-            </p>
-            <p class="cert-card__meta"><!-- TODO: fill in — Issued: YEAR --></p>
-          </div>
-        </article>
-
-        <!-- PLACEHOLDER: Institute Council Certificate -->
-        <article class="glass-card cert-card" data-animate="fade-up">
-          <div class="cert-card__icon" aria-hidden="true">🏛️</div>
-          <div class="cert-card__content">
-            <p class="cert-card__issuer">Aalborg University</p>
-            <h3 class="cert-card__title">Institute Council Member Certificate</h3>
-            <p class="cert-card__desc">
-              Awarded for active participation as an elected member of the institute council
-              at Aalborg University, contributing to academic governance and student representation.
-              <!-- TODO: fill in — add any additional details -->
-            </p>
-            <p class="cert-card__meta"><!-- TODO: fill in — Issued: YEAR --></p>
+          <div class="cert-card__body">
+            <div class="cert-card__icon" aria-hidden="true">🎓</div>
+            <div class="cert-card__content">
+              <p class="cert-card__issuer">Harvard University</p>
+              <h3 class="cert-card__title">CS50P — Introduction to Programming with Python</h3>
+              <p class="cert-card__desc">
+                Completed Harvard's rigorous introduction to Python programming, covering data
+                structures, algorithms, unit testing, and clean code practices with a focus on
+                structured problem solving.
+              </p>
+              <p class="cert-card__meta">Issued: 2022</p>
+            </div>
           </div>
         </article>
 
@@ -112,6 +181,7 @@
       <nav class="footer__links" aria-label="Footer navigation">
         <a href="projects.html">Projects</a>
         <a href="certifications.html">Certifications</a>
+        <a href="experience.html">Experience</a>
         <a href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="contact.html">Contact</a>
       </nav>
