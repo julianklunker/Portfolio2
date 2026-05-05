@@ -4,6 +4,7 @@
 
 [build]
   publish = "src"
+  command = ""
 
 # Safety-net redirect for any future client-side routing
 [[redirects]]
