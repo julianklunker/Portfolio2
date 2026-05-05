@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Certifications — Julian Zachar-Fink. Academic certificates and professional credentials." />
+  <title>Certifications — Julian Zachar-Fink</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles/home.css" />
+</head>
+<body class="cosmic-bg">
+
+  <div class="star-field" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       NAV
+       ========================================================= -->
+  <header class="glass-nav" style="position: sticky; top: 0; z-index: 50;">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">JZF</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="certifications.html" aria-current="page">Certifications</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="btn-primary">Get in Touch</a>
+      <button class="nav-hamburger" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main style="position: relative; z-index: 10;">
+
+    <section class="section-container" style="padding-block: var(--space-10);" aria-labelledby="certs-heading">
+      <p class="section-eyebrow" data-animate="fade-up">Credentials</p>
+      <h1 class="section-heading" id="certs-heading" data-animate="fade-up">Certifications &amp; Achievements</h1>
+      <p class="section-subheading" data-animate="fade-up">
+        Formal recognition of technical skills, professional methodologies, and academic contributions.
+      </p>
+
+      <!-- Certificate cards — ADD NEW CERTIFICATE CARDS INSIDE THIS DIV -->
+      <div class="cards-grid" style="grid-template-columns: 1fr;">
+
+        <!-- Harvard CS50P -->
+        <article class="glass-card cert-card" data-animate="fade-up">
+          <div class="cert-card__icon" aria-hidden="true">🎓</div>
+          <div class="cert-card__content">
+            <p class="cert-card__issuer">Harvard University</p>
+            <h3 class="cert-card__title">CS50P — Introduction to Programming with Python</h3>
+            <p class="cert-card__desc">
+              Completed Harvard's rigorous introduction to Python programming, covering data
+              structures, algorithms, unit testing, and clean code practices with a focus on
+              structured problem solving.
+            </p>
+            <p class="cert-card__meta">Issued: 2022</p>
+          </div>
+        </article>
+
+        <!-- PLACEHOLDER: Scrum Certificate -->
+        <article class="glass-card cert-card" data-animate="fade-up">
+          <div class="cert-card__icon" aria-hidden="true">📋</div>
+          <div class="cert-card__content">
+            <!-- TODO: fill in — update issuer, year, and description when certificate is received -->
+            <p class="cert-card__issuer"><!-- TODO: fill in issuer --></p>
+            <h3 class="cert-card__title">Scrum Certificate</h3>
+            <p class="cert-card__desc">
+              Certified in Scrum agile methodology, covering sprint planning, backlog management,
+              and cross-functional team collaboration.
+              <!-- TODO: fill in — update with specific cert details -->
+            </p>
+            <p class="cert-card__meta"><!-- TODO: fill in — Issued: YEAR --></p>
+          </div>
+        </article>
+
+        <!-- PLACEHOLDER: Institute Council Certificate -->
+        <article class="glass-card cert-card" data-animate="fade-up">
+          <div class="cert-card__icon" aria-hidden="true">🏛️</div>
+          <div class="cert-card__content">
+            <p class="cert-card__issuer">Aalborg University</p>
+            <h3 class="cert-card__title">Institute Council Member Certificate</h3>
+            <p class="cert-card__desc">
+              Awarded for active participation as an elected member of the institute council
+              at Aalborg University, contributing to academic governance and student representation.
+              <!-- TODO: fill in — add any additional details -->
+            </p>
+            <p class="cert-card__meta"><!-- TODO: fill in — Issued: YEAR --></p>
+          </div>
+        </article>
+
+      </div>
+      <!-- END CERTIFICATE CARDS -->
+
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer section-container">
+    <div class="footer__inner">
+      <div>
+        <p class="footer__brand-name">Julian Zachar-Fink</p>
+        <p class="footer__brand-subtitle">Mechanical Engineering Student · Aalborg University</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer navigation">
+        <a href="projects.html">Projects</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer__copy">© 2025 Julian Zachar-Fink. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/transitions.js"></script>
+</body>
+</html>

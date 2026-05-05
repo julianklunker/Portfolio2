@@ -6,73 +6,53 @@
   <meta name="description" content="Julian Zachar-Fink — Mechanical Engineering student at Aalborg University. Portfolio of mechanical and software engineering projects." />
   <title>Julian Zachar-Fink — Engineering Portfolio</title>
 
-  <!-- Preconnect for Google Fonts (loaded via variables.css @import) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-  <!-- home.css imports global.css which imports variables.css -->
   <link rel="stylesheet" href="styles/home.css" />
 </head>
 <body class="cosmic-bg">
 
-  <!-- Fixed decorative star-field layer (z-index: 0) -->
   <div class="star-field" aria-hidden="true"></div>
 
   <!-- =========================================================
-       NAV — sticky glassmorphism navigation bar
+       NAV
        ========================================================= -->
   <header class="glass-nav" style="position: sticky; top: 0; z-index: 50;">
     <div class="nav-inner">
-
       <a href="index.html" class="nav-logo">JZF</a>
-
       <nav aria-label="Main navigation">
         <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
+          <li><a href="index.html#about" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
-
       <a href="contact.html" class="btn-primary">Get in Touch</a>
-
       <button class="nav-hamburger" aria-label="Open navigation" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </button>
-
     </div>
   </header>
 
-  <!-- =========================================================
-       MAIN — sits at z-index 10 above the star-field layer
-       ========================================================= -->
   <main style="position: relative; z-index: 10;">
 
     <!-- =====================================================
-         HERO SECTION
+         HERO
          ===================================================== -->
     <section class="hero section-container" id="about">
       <div class="hero__grid">
 
-        <!-- Left: text content -->
         <div class="hero__content">
           <p class="hero__eyebrow">Mechanical Engineering Student</p>
-
           <h1 class="hero__name">Julian Zachar-Fink</h1>
-
           <p class="hero__title">Mechanical Engineering Student at Aalborg University</p>
-
           <p class="hero__bio">
             Mechanical Engineering student at Aalborg University. Dedicated to strong
             teamwork and real-life problem solving through the Problem Based Learning model.
           </p>
 
-          <!-- Credential tags
-               To add a new credential, copy one .credential-tag block below -->
           <div class="hero__credentials">
-
             <!-- ADD NEW CREDENTIAL TAGS INSIDE THIS DIV -->
             <div class="credential-tag">
               <span class="credential-tag__title">Model Student</span>
@@ -87,22 +67,15 @@
               <span class="credential-tag__subtitle">Python Certified</span>
             </div>
             <!-- END CREDENTIAL TAGS -->
-
           </div>
 
           <div class="hero__actions">
-            <a href="#projects" class="btn-primary">View Projects</a>
+            <a href="projects.html" class="btn-primary">View Projects</a>
             <a href="contact.html" class="btn-ghost">Let's Connect</a>
           </div>
         </div>
 
-        <!-- Right: profile image -->
         <div class="hero__image-wrap">
-          <!--
-            Profile image file: src/assets/images/profile.jpg
-            If the file is missing, the onerror handler hides the img
-            and shows the placeholder div instead — no broken icon shown.
-          -->
           <img
             src="assets/images/profile.jpg"
             alt="Julian Zachar-Fink, Mechanical Engineering student at Aalborg University"
@@ -116,7 +89,6 @@
 
       </div>
 
-      <!-- Scroll-down indicator -->
       <div class="scroll-indicator" aria-hidden="true">
         <div class="scroll-indicator__line"></div>
         <span>Scroll</span>
@@ -124,7 +96,7 @@
     </section>
 
     <!-- =====================================================
-         PHILOSOPHY QUOTE BAND
+         PHILOSOPHY QUOTE
          ===================================================== -->
     <section class="section-container" style="padding-block: var(--space-6);" aria-label="Philosophy">
       <div class="glass-card" style="padding: var(--space-8); text-align: center;" data-animate="fade-up">
@@ -136,52 +108,18 @@
     </section>
 
     <!-- =====================================================
-         CERTIFICATES SECTION
+         FEATURED PROJECTS (2 highlights)
          ===================================================== -->
-    <section class="section-container" id="certificates" style="padding-block: var(--space-10);" aria-labelledby="certs-heading">
-      <p class="section-eyebrow" data-animate="fade-up">Credentials</p>
-      <h2 class="section-heading" id="certs-heading" data-animate="fade-up">Certificates &amp; Achievements</h2>
-      <p class="section-subheading" data-animate="fade-up">Formal recognition of technical skills and academic accomplishments.</p>
-
-      <!-- Certificate cards — ADD NEW CERTIFICATE CARDS INSIDE THIS DIV -->
-      <div class="cards-grid" style="grid-template-columns: 1fr;">
-
-        <!-- CERTIFICATE CARD — copy this article block to add a new certificate -->
-        <article class="glass-card cert-card" data-animate="fade-up">
-          <div class="cert-card__icon" aria-hidden="true">🎓</div>
-          <div class="cert-card__content">
-            <p class="cert-card__issuer">Harvard University</p>
-            <h3 class="cert-card__title">CS50P — Introduction to Programming with Python</h3>
-            <p class="cert-card__desc">
-              Completed Harvard's rigorous introduction to Python programming, covering data
-              structures, algorithms, unit testing, and clean code practices with a focus on
-              structured problem solving.
-            </p>
-            <p class="cert-card__meta">Issued: 2022</p>
-          </div>
-        </article>
-        <!-- END CERTIFICATE CARDS -->
-
-      </div>
-    </section>
-
-    <!-- =====================================================
-         MECHANICAL PROJECTS SECTION
-         ===================================================== -->
-    <section class="section-container" id="projects" style="padding-block: var(--space-10);" aria-labelledby="mech-heading">
-      <p class="section-eyebrow" data-animate="fade-up">Engineering</p>
-      <h2 class="section-heading" id="mech-heading" data-animate="fade-up">Mechanical Projects</h2>
+    <section class="section-container" id="projects" style="padding-block: var(--space-10);" aria-labelledby="featured-heading">
+      <p class="section-eyebrow" data-animate="fade-up">Highlights</p>
+      <h2 class="section-heading" id="featured-heading" data-animate="fade-up">Featured Projects</h2>
       <p class="section-subheading" data-animate="fade-up">
-        Projects developed through Aalborg University's Problem Based Learning methodology —
-        real-world challenges solved through analysis, design, and prototyping.
+        A selection of recent engineering and software work.
       </p>
 
-      <!-- Mechanical project cards — ADD NEW MECHANICAL PROJECT CARDS INSIDE THIS DIV -->
       <div class="cards-grid">
 
-        <!-- MECHANICAL PROJECT CARD — copy this article block to add a new mechanical project.
-             To add an image: place file in src/assets/images/ and update the src attribute.
-             To add a PDF: place file in src/assets/pdf/ and update the href attribute. -->
+        <!-- Highlight 1: Trash Compactor -->
         <article class="glass-card" data-animate="fade-up" style="display: flex; flex-direction: column;">
           <div class="project-card__image-wrap">
             <img
@@ -199,82 +137,27 @@
             <h3 class="project-card__title">2nd Semester: Trash Compactor</h3>
             <p class="project-card__desc">
               Analysis, design, and calculation of a residential trash compactor prototype.
-              Focused on mechanical efficiency and user safety — handling compaction force
-              calculations and the outsourcing of custom manufactured components.
+              Focused on mechanical efficiency, compaction force calculations, and outsourcing
+              of custom manufactured components.
             </p>
             <div class="project-card__tags">
               <span class="tag">SolidWorks</span>
               <span class="tag">Mechanical Calculation</span>
               <span class="tag">Material Selection</span>
-              <span class="tag">Outsourcing</span>
             </div>
             <div class="project-card__footer">
-              <a
-                href="assets/pdf/MP_MTD_P2.pdf"
-                class="project-card__link"
-                target="_blank"
-                rel="noopener"
-                aria-label="Download Trash Compactor project PDF"
-              >
-                Download PDF
+              <a href="projects.html" class="project-card__link">
+                See all projects
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
                 </svg>
               </a>
             </div>
           </div>
         </article>
 
-        <article class="glass-card" data-animate="fade-up" style="display: flex; flex-direction: column;">
-          <div class="project-card__image-wrap">
-            <!-- TODO: fill in — add image to assets/images/MP3Img.png and update this src -->
-            <div class="project-card__image-placeholder" aria-label="No image yet for Towpreg Machine">
-              <span style="font-size: 48px;">⚙️</span>
-              <span style="font-size: var(--text-xs); color: var(--color-outline);">Image coming soon</span>
-            </div>
-          </div>
-          <div class="project-card__body">
-            <p class="project-card__category">Mechanical Engineering</p>
-            <h3 class="project-card__title">3rd Semester: Towpreg Machine</h3>
-            <p class="project-card__desc">
-              Designed and prototyped a desktop machine to consistently impregnate carbon
-              fibre tows with resin for composite manufacturing testing. Focused on uniform
-              resin distribution and fiber guiding system design.
-            </p>
-            <div class="project-card__tags">
-              <span class="tag">SolidWorks</span>
-              <span class="tag">Composite Materials</span>
-              <span class="tag">Machine Design</span>
-              <span class="tag">Aalborg PBL</span>
-            </div>
-            <div class="project-card__footer">
-              <!-- TODO: fill in — add PDF link when available -->
-              <span style="font-size: var(--text-xs); color: var(--color-outline);">PDF coming soon</span>
-            </div>
-          </div>
-        </article>
-
-      </div>
-      <!-- END MECHANICAL PROJECT CARDS -->
-    </section>
-
-    <!-- =====================================================
-         SOFTWARE PROJECTS SECTION
-         ===================================================== -->
-    <section class="section-container" style="padding-block: var(--space-10);" aria-labelledby="sw-heading">
-      <p class="section-eyebrow" data-animate="fade-up">Programming</p>
-      <h2 class="section-heading" id="sw-heading" data-animate="fade-up">Software Projects</h2>
-      <p class="section-subheading" data-animate="fade-up">
-        Programming work spanning Python applications, AI agent development, and web development.
-      </p>
-
-      <!-- Software project cards — ADD NEW SOFTWARE PROJECT CARDS INSIDE THIS DIV -->
-      <div class="cards-grid">
-
-        <!-- SOFTWARE PROJECT CARD — copy this article block to add a new software project.
-             For AI agent projects or website creation projects, use the same structure. -->
+        <!-- Highlight 2: CS50 Python -->
         <article class="glass-card" data-animate="fade-up" style="display: flex; flex-direction: column;">
           <div class="project-card__image-wrap">
             <div class="project-card__image-placeholder" style="background: rgba(51, 214, 204, 0.04);" aria-label="CS50 Python project">
@@ -286,139 +169,36 @@
             <h3 class="project-card__title">CS50 Python Final Project</h3>
             <p class="project-card__desc">
               Comprehensive Python application developed for Harvard's CS50P course.
-              Demonstrates structured problem solving, data structures, unit testing, and
-              clean code practices following PEP-8 standards.
+              Demonstrates structured problem solving, data structures, and unit testing.
             </p>
             <div class="project-card__tags">
               <span class="tag">Python</span>
               <span class="tag">Unit Testing</span>
-              <span class="tag">SQL</span>
               <span class="tag">Harvard CS50</span>
             </div>
             <div class="project-card__footer">
-              <a
-                href="https://github.com/me50/julianklunker/tree/cs50/problems/2022/python/project"
-                class="project-card__link"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="View CS50 Python project on GitHub"
-              >
-                View on GitHub
+              <a href="projects.html" class="project-card__link">
+                See all projects
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
-                  <polyline points="15 3 21 3 21 9"/>
-                  <line x1="10" y1="14" x2="21" y2="3"/>
+                  <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
                 </svg>
               </a>
             </div>
           </div>
         </article>
 
-        <article class="glass-card" data-animate="fade-up" style="display: flex; flex-direction: column;">
-          <div class="project-card__image-wrap">
-            <div class="project-card__image-placeholder" style="background: rgba(251, 146, 60, 0.04);" aria-label="This portfolio website">
-              <span style="font-size: 56px;">🌐</span>
-            </div>
-          </div>
-          <div class="project-card__body">
-            <p class="project-card__category">Web Development</p>
-            <h3 class="project-card__title">Engineering Portfolio Website</h3>
-            <p class="project-card__desc">
-              This site — a personal portfolio built with plain HTML, CSS, and vanilla
-              JavaScript. Designed with glassmorphism aesthetics, scroll animations, and
-              deployed automatically via Netlify on every Git push.
-            </p>
-            <div class="project-card__tags">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">Netlify</span>
-            </div>
-            <div class="project-card__footer">
-              <span style="font-size: var(--text-xs); font-weight: 600; color: var(--color-accent); letter-spacing: 0.05em; text-transform: uppercase;">
-                Live — You're looking at it
-              </span>
-            </div>
-          </div>
-        </article>
-
       </div>
-      <!-- END SOFTWARE PROJECT CARDS -->
-    </section>
 
-    <!-- =====================================================
-         SKILLS SECTION
-         ===================================================== -->
-    <section class="section-container skills-section" style="padding-block: var(--space-10);" aria-labelledby="skills-heading">
-      <p class="section-eyebrow" data-animate="fade-up">Expertise</p>
-      <h2 class="section-heading" id="skills-heading" data-animate="fade-up">Skills &amp; Competencies</h2>
-      <p class="section-subheading" data-animate="fade-up">Core skills developed through academic coursework and project-based engineering work.</p>
-
-      <div class="glass-card" style="padding: var(--card-padding);" data-animate="fade-up">
-        <div class="skills-grid">
-
-          <!-- Each skill: set --skill-width via inline style; JS triggers animation -->
-          <div class="skill-item">
-            <div class="skill-item__header">
-              <span class="skill-item__name">PBL Problem Solving</span>
-              <span class="skill-item__pct">95%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-bar__fill" style="--skill-width: 95%;"></div>
-            </div>
-          </div>
-
-          <div class="skill-item">
-            <div class="skill-item__header">
-              <span class="skill-item__name">Teamwork &amp; Leadership</span>
-              <span class="skill-item__pct">95%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-bar__fill" style="--skill-width: 95%;"></div>
-            </div>
-          </div>
-
-          <div class="skill-item">
-            <div class="skill-item__header">
-              <span class="skill-item__name">Engineering Mathematics</span>
-              <span class="skill-item__pct">92%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-bar__fill" style="--skill-width: 92%;"></div>
-            </div>
-          </div>
-
-          <div class="skill-item">
-            <div class="skill-item__header">
-              <span class="skill-item__name">Python (CS50)</span>
-              <span class="skill-item__pct">88%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-bar__fill" style="--skill-width: 88%;"></div>
-            </div>
-          </div>
-
-          <div class="skill-item">
-            <div class="skill-item__header">
-              <span class="skill-item__name">SolidWorks</span>
-              <span class="skill-item__pct">85%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-bar__fill" style="--skill-width: 85%;"></div>
-            </div>
-          </div>
-
-          <div class="skill-item">
-            <div class="skill-item__header">
-              <span class="skill-item__name">Materials Engineering</span>
-              <span class="skill-item__pct">82%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-bar__fill" style="--skill-width: 82%;"></div>
-            </div>
-          </div>
-
-        </div>
+      <!-- CTA to full projects page -->
+      <div style="text-align: center; margin-top: var(--space-6);" data-animate="fade-up">
+        <a href="projects.html" class="btn-ghost" style="display: inline-flex; align-items: center; gap: 8px;">
+          View All Projects
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </a>
       </div>
     </section>
 
@@ -434,8 +214,9 @@
         <p class="footer__brand-subtitle">Mechanical Engineering Student · Aalborg University</p>
       </div>
       <nav class="footer__links" aria-label="Footer navigation">
+        <a href="projects.html">Projects</a>
+        <a href="certifications.html">Certifications</a>
         <a href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/me50/julianklunker/tree/cs50/problems/2022/python/project" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="contact.html">Contact</a>
       </nav>
       <p class="footer__copy">© 2025 Julian Zachar-Fink. All rights reserved.</p>
@@ -443,6 +224,5 @@
   </footer>
 
   <script src="js/transitions.js"></script>
-
 </body>
 </html>

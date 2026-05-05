@@ -1,7 +1,8 @@
 /* ============================================================
    transitions.js — vanilla JS only, no framework
    Handles: page fade-in, scroll animations, skill bars,
-            mobile nav, Netlify form success display.
+            mobile nav, Netlify form success display,
+            parallax star field.
    ============================================================ */
 
 (function () {
@@ -94,7 +95,21 @@
     }
 
     /* ----------------------------------------------------------
-       5. Netlify form success state
+       5. Parallax star field
+       The .star-field div is position:fixed with a tiling pattern.
+       Translating it at 30% scroll speed gives a subtle depth effect
+       while the cosmic gradient (background-attachment:fixed on body)
+       stays completely still.
+    ---------------------------------------------------------- */
+    var starField = document.querySelector('.star-field');
+    if (starField) {
+      window.addEventListener('scroll', function () {
+        starField.style.transform = 'translateY(' + (-window.scrollY * 0.15) + 'px)';
+      }, { passive: true });
+    }
+
+    /* ----------------------------------------------------------
+       6. Netlify form success state
        Netlify redirects to contact.html?submitted=true after a
        successful form submission. Show the success message and
        hide the form if that param is present.
