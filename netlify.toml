@@ -1,0 +1,12 @@
+# Netlify configuration
+# publish = "src" means Netlify serves files from the src/ folder as the web root.
+# No build command is needed — this is plain static HTML.
+
+[build]
+  publish = "src"
+
+# Safety-net redirect for any future client-side routing
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200

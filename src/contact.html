@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Julian Zachar-Fink — Mechanical Engineering student at Aalborg University." />
+  <title>Contact — Julian Zachar-Fink</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- contact.css imports global.css which imports variables.css -->
+  <link rel="stylesheet" href="styles/contact.css" />
+</head>
+<body class="cosmic-bg">
+
+  <div class="star-field" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       NAV
+       ========================================================= -->
+  <header class="glass-nav" style="position: sticky; top: 0; z-index: 50;">
+    <div class="nav-inner">
+
+      <a href="index.html" class="nav-logo">JZF</a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="btn-primary" aria-current="page">Get in Touch</a>
+
+      <button class="nav-hamburger" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- =========================================================
+       MAIN
+       ========================================================= -->
+  <main style="position: relative; z-index: 10;">
+
+    <section class="contact-page section-container">
+
+      <div class="contact-grid">
+
+        <!-- Left column: info + social links -->
+        <div data-animate="fade-up">
+
+          <p class="contact-eyebrow">Get in touch</p>
+          <h1 class="contact-heading">Let's <span>Connect</span></h1>
+          <p class="contact-intro">
+            Open to collaboration, internship opportunities, or just a conversation about
+            engineering. Reach out through any channel below.
+          </p>
+
+          <div class="contact-social-list">
+
+            <!-- Email -->
+            <a href="mailto:Julianzf03@gmail.com" class="contact-social-item">
+              <div class="contact-social-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--color-on-surface-variant)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-social-label">Email</p>
+                <p class="contact-social-value">Julianzf03@gmail.com</p>
+              </div>
+            </a>
+
+            <!-- LinkedIn -->
+            <a
+              href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/"
+              class="contact-social-item"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="contact-social-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--color-on-surface-variant)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-social-label">LinkedIn</p>
+                <p class="contact-social-value">linkedin.com/in/julian-zachar-fink</p>
+              </div>
+            </a>
+
+            <!-- GitHub -->
+            <a
+              href="https://github.com/me50/julianklunker/tree/cs50/problems/2022/python/project"
+              class="contact-social-item"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="contact-social-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--color-on-surface-variant)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 22v-4a4.8 4.8 0 00-1-3.2c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 004 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+                  <path d="M9 18c-4.51 2-5-2-7-2"/>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-social-label">GitHub</p>
+                <p class="contact-social-value">github.com/me50/julianklunker</p>
+              </div>
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- Right column: Netlify contact form -->
+        <div class="glass-card form-card" data-animate="fade-up">
+
+          <!--
+            NETLIFY FORM SETUP:
+            - The `data-netlify="true"` attribute tells Netlify's build bot to process this form.
+            - The `name="contact"` attribute is the form's identifier in the Netlify dashboard.
+            - The hidden `form-name` input is required for Netlify to match AJAX submissions.
+            - The `netlify-honeypot` attribute adds a hidden spam trap field.
+            - After submission, Netlify redirects to contact.html?submitted=true
+              and transitions.js shows the success message.
+            - Submissions appear at: Netlify dashboard → Site → Forms → "contact"
+          -->
+          <form
+            name="contact"
+            method="POST"
+            action="contact.html?submitted=true"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            id="contact-form"
+          >
+            <!-- Required hidden inputs for Netlify -->
+            <input type="hidden" name="form-name" value="contact" />
+            <p style="display: none;">
+              <label>Do not fill this out: <input name="bot-field" /></label>
+            </p>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Name</label>
+              <input
+                class="form-input"
+                type="text"
+                id="contact-name"
+                name="name"
+                placeholder="Your full name"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Email</label>
+              <input
+                class="form-input"
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="your@email.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-message">Message</label>
+              <textarea
+                class="form-textarea"
+                id="contact-message"
+                name="message"
+                placeholder="What's on your mind?"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary form-submit">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+
+          </form>
+
+          <!-- Success state — shown by transitions.js after ?submitted=true -->
+          <div class="form-success" id="form-success" aria-live="polite">
+            <p style="font-size: 48px; margin-bottom: var(--space-2);">✅</p>
+            <p class="form-success__title">Message received.</p>
+            <p class="form-success__text">I'll get back to you within 24–48 hours.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer section-container">
+    <div class="footer__inner">
+      <div>
+        <p class="footer__brand-name">Julian Zachar-Fink</p>
+        <p class="footer__brand-subtitle">Mechanical Engineering Student · Aalborg University</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer navigation">
+        <a href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/me50/julianklunker/tree/cs50/problems/2022/python/project" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <p class="footer__copy">© 2025 Julian Zachar-Fink. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/transitions.js"></script>
+
+</body>
+</html>

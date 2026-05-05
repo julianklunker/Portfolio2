@@ -1,0 +1,19 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
+
+# Node (if npm tooling is ever added locally)
+node_modules/
+npm-debug.log*
+
+# Netlify local cache
+.netlify/
+
+# Environment files — never commit secrets
+.env
+.env.local
