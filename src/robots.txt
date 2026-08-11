@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: fill in — add the sitemap line once the live domain is set:
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml

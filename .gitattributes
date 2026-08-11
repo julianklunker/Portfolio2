@@ -1,0 +1,19 @@
+# Normalise line endings for text files.
+* text=auto eol=lf
+
+# Binary assets — treat as binary, and explicitly DO NOT route through
+# Git LFS.
+#
+# Why this file exists: a project PDF was previously committed as a Git LFS
+# pointer (from a global LFS config, not from this repo), but the LFS object
+# was never uploaded to GitHub. Netlify does not fetch LFS objects on build,
+# so the live "Download PDF" link served a 136-byte text pointer instead of
+# a document. Unsetting the filter here keeps that from happening again.
+#
+# Keep committed PDFs small — compress to a few MB before adding one.
+*.pdf  binary -filter -diff -merge
+*.png  binary -filter -diff -merge
+*.jpg  binary -filter -diff -merge
+*.jpeg binary -filter -diff -merge
+*.webp binary -filter -diff -merge
+*.ico  binary -filter -diff -merge

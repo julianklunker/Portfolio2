@@ -17,3 +17,10 @@ npm-debug.log*
 # Environment files — never commit secrets
 .env
 .env.local
+
+# Source material — original full-resolution project reports and CV.
+# These are the working copies used to write the site content; they are
+# far too large to ship (50 MB+ each) and one contains personal contact
+# details. Anything that needs publishing gets compressed and placed in
+# src/assets/pdf/ deliberately.
+PDFs/

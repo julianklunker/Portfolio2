@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Towpreg machine — 3rd semester mechanical engineering project at Aalborg University. A desktop machine for impregnating carbon fibre tows with resin." />
+  <title>Towpreg Machine — Julian Zachar-Fink</title>
+
+  <meta property="og:type"        content="article" />
+  <meta property="og:title"       content="Towpreg Machine — MP-03" />
+  <meta property="og:description" content="A desktop machine that consistently impregnates carbon fibre tows with resin for composite manufacturing testing." />
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#08090a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Public+Sans:wght@400;500;600;700&display=swap" />
+
+  <link rel="stylesheet" href="../styles/variables.css" />
+  <link rel="stylesheet" href="../styles/global.css" />
+  <link rel="stylesheet" href="../styles/site.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="sheet-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="nav">
+      <a href="../index.html" class="nav__logo">JZF <span>/ Portfolio</span></a>
+
+      <div class="nav__menu" id="nav-menu">
+        <nav aria-label="Main">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="../index.html">Index</a></li>
+            <li><a class="nav__link" href="../projects.html" aria-current="page">Work</a></li>
+            <li><a class="nav__link" href="../certifications.html">Credentials</a></li>
+            <li><a class="nav__link" href="../experience.html">Experience</a></li>
+            <li><a class="nav__link" href="../contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="../contact.html" class="btn btn--primary nav__cta-mobile">Get in touch</a>
+      </div>
+
+      <a href="../contact.html" class="btn btn--primary nav__cta-desktop">Get in touch</a>
+
+      <button class="nav__toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main" id="main">
+
+    <article class="container">
+
+      <header class="detail-header">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Index</a>
+          <span aria-hidden="true">/</span>
+          <a href="../projects.html">Work</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">MP-03</span>
+        </nav>
+
+        <p class="eyebrow">Mechanical &middot; MP-03</p>
+        <h1 class="detail-title">Towpreg Machine</h1>
+
+        <p class="lede">
+          A desktop machine that pulls carbon fibre tow through a resin bath and
+          delivers it impregnated at a consistent, repeatable resin content — built
+          so composite test specimens start from a known input.
+        </p>
+
+        <div class="detail-actions">
+          <a href="../projects.html" class="btn btn--ghost">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="19" y1="12" x2="5" y2="12" /><polyline points="12 19 5 12 12 5" />
+            </svg>
+            All projects
+          </a>
+          <a href="../contact.html" class="btn btn--ghost">Request the report</a>
+        </div>
+      </header>
+
+      <dl class="detail-spec">
+        <div><dt>Semester</dt><dd>03</dd></div>
+        <div><dt>Institution</dt><dd>Aalborg Univ.</dd></div>
+        <div><dt>Method</dt><dd>AAU PBL</dd></div>
+        <div><dt>Discipline</dt><dd>Mechanical</dd></div>
+        <div><dt>Outcome</dt><dd>Prototype</dd></div>
+      </dl>
+
+      <div class="detail-layout">
+
+        <nav class="detail-toc" aria-label="On this page">
+          <a href="#brief">Brief</a>
+          <a href="#approach">Approach</a>
+          <a href="#engineering">Engineering</a>
+          <a href="#outcome">Outcome</a>
+        </nav>
+
+        <div class="detail-body">
+
+          <section id="brief">
+            <h2>Brief</h2>
+            <div class="prose">
+              <p>
+                Towpreg is carbon fibre tow that has already been impregnated with
+                resin before it is laid up. If the resin content varies along the tow,
+                every specimen made from it varies too — and any test result becomes a
+                measurement of the impregnation process rather than of the material.
+              </p>
+              <p>
+                The project was to design and prototype a <strong>desktop-scale
+                machine</strong> that impregnates carbon fibre tow consistently enough
+                to be used as a controlled input for composite manufacturing testing.
+              </p>
+            </div>
+
+            <!-- TODO: fill in — add photographs or CAD renders of the machine to
+                 src/assets/images/ (suggested: MP3-machine.jpg, MP3-guiding.jpg)
+                 and insert them as .detail-figure blocks here. This page currently
+                 has no images, which is the single biggest thing holding it back. -->
+          </section>
+
+          <section id="approach">
+            <h2>Approach</h2>
+
+            <h3>Uniform resin distribution</h3>
+            <div class="prose">
+              <p>
+                The central design problem was getting the same amount of resin onto
+                every length of tow. Too little and the fibres are dry; too much and the
+                specimen is resin-rich and weak for its weight. The machine had to hold
+                that ratio steady while the tow moved through it.
+              </p>
+            </div>
+
+            <h3>Fibre guiding system</h3>
+            <div class="prose">
+              <p>
+                Carbon tow is a flat bundle of unbonded filaments and it will spread,
+                twist or snag given the chance. A dedicated <strong>guiding
+                system</strong> was designed to keep the tow flat, aligned and under
+                controlled tension from spool to output.
+              </p>
+            </div>
+
+            <h3>Desktop scale</h3>
+            <div class="prose">
+              <p>
+                Keeping the machine to desktop size meant it could sit in a university
+                workshop and be used for testing without dedicated floor space or
+                industrial services — a constraint that drove the layout throughout.
+              </p>
+            </div>
+          </section>
+
+          <section id="engineering">
+            <h2>Engineering</h2>
+            <ul class="bullets">
+              <li><span><strong>Machine design.</strong> Full mechanism and frame designed in SolidWorks, from spool mount through resin bath and guiding to take-up.</span></li>
+              <li><span><strong>Composite materials.</strong> Working knowledge of carbon fibre tow behaviour, resin systems, and what governs fibre-volume fraction in the finished part.</span></li>
+              <li><span><strong>Tension and alignment.</strong> Guiding geometry designed to keep the tow flat and consistently tensioned through the wet section.</span></li>
+              <li><span><strong>Prototyping.</strong> Built and iterated as a physical machine rather than left as a CAD model.</span></li>
+            </ul>
+
+            <!-- TODO: fill in — add measured results from the report (achieved resin
+                 content and its variation, throughput/line speed, tow sizes handled)
+                 as a .result-grid here. -->
+          </section>
+
+          <section id="outcome">
+            <h2>Outcome</h2>
+            <div class="prose">
+              <p>
+                A working desktop towpreg machine that produces impregnated carbon fibre
+                tow for composite manufacturing testing, with the guiding system and
+                resin distribution as the designed core of the build.
+              </p>
+            </div>
+
+            <h3>What I took from it</h3>
+            <ul class="bullets">
+              <li><span>Designing for process consistency, where the output is a repeatable material rather than a single part.</span></li>
+              <li><span>Handling a material that actively resists being handled — fibre alignment, tension and spreading.</span></li>
+              <li><span>Taking a machine from concept to a physical prototype that other people can run.</span></li>
+            </ul>
+          </section>
+
+        </div>
+      </div>
+
+      <nav class="detail-nav" aria-label="Project navigation">
+        <a href="trash-compactor.html">
+          <span class="detail-nav__dir">Previous</span>
+          <span class="detail-nav__title">Residential Trash Compactor</span>
+        </a>
+        <a href="portfolio-site.html">
+          <span class="detail-nav__dir">Next</span>
+          <span class="detail-nav__title">Engineering Portfolio Website</span>
+        </a>
+      </nav>
+
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__name">Julian Zachar-Fink</p>
+          <p class="footer__role">Mechanical Engineering student at Aalborg University, working through the Problem Based Learning model.</p>
+        </div>
+        <div>
+          <p class="footer__col-title">Site</p>
+          <div class="footer__links">
+            <a href="../projects.html">Work</a>
+            <a href="../certifications.html">Credentials</a>
+            <a href="../experience.html">Experience</a>
+            <a href="../contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__col-title">Elsewhere</p>
+          <div class="footer__links">
+            <a href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/julianklunker" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="mailto:Julianzf03@gmail.com">Julianzf03@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__base">
+        <p class="mono">&copy; 2026 Julian Zachar-Fink</p>
+        <p class="mono">Aalborg, Denmark</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/transitions.js" defer></script>
+</body>
+</html>

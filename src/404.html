@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Not found — Julian Zachar-Fink</title>
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#08090a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Public+Sans:wght@400;500;600;700&display=swap" />
+
+  <!-- Absolute paths: this page is served from any URL depth. -->
+  <link rel="stylesheet" href="/styles/variables.css" />
+  <link rel="stylesheet" href="/styles/global.css" />
+  <link rel="stylesheet" href="/styles/site.css" />
+</head>
+<body>
+
+  <div class="sheet-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="nav">
+      <a href="/index.html" class="nav__logo">JZF <span>/ Portfolio</span></a>
+
+      <div class="nav__menu" id="nav-menu">
+        <nav aria-label="Main">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="/index.html">Index</a></li>
+            <li><a class="nav__link" href="/projects.html">Work</a></li>
+            <li><a class="nav__link" href="/certifications.html">Credentials</a></li>
+            <li><a class="nav__link" href="/experience.html">Experience</a></li>
+            <li><a class="nav__link" href="/contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="/contact.html" class="btn btn--primary nav__cta-mobile">Get in touch</a>
+      </div>
+
+      <a href="/contact.html" class="btn btn--primary nav__cta-desktop">Get in touch</a>
+
+      <button class="nav__toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main" id="main">
+    <section class="container notfound">
+      <p class="eyebrow" style="width: 100%;">Error 404</p>
+      <p class="notfound__code">404</p>
+      <h1 class="h-page" style="margin-top: var(--space-3);">This drawing isn't on file</h1>
+      <p class="lede">
+        The page you asked for doesn't exist, or it moved. The links below still work.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-5);">
+        <a href="/index.html" class="btn btn--primary">Back to the index</a>
+        <a href="/projects.html" class="btn btn--ghost">View the work</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__base" style="margin-top: 0;">
+        <p class="mono">&copy; 2026 Julian Zachar-Fink</p>
+        <p class="mono">Aalborg, Denmark</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/transitions.js" defer></script>
+</body>
+</html>

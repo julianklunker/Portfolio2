@@ -2,202 +2,354 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Julian Zachar-Fink — Mechanical Engineering student at Aalborg University. Portfolio of mechanical and software engineering projects." />
-  <title>Julian Zachar-Fink — Engineering Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Julian Zachar-Fink — Mechanical Engineering student at Aalborg University. Portfolio of mechanical design and software engineering projects." />
+  <meta name="author" content="Julian Zachar-Fink" />
+  <title>Julian Zachar-Fink — Mechanical Engineering Portfolio</title>
+
+  <!-- TODO: fill in — replace with the live domain once it is set,
+       then uncomment. Open Graph requires absolute URLs.
+  <link rel="canonical" href="https://YOUR-DOMAIN/" />
+  <meta property="og:url"   content="https://YOUR-DOMAIN/" />
+  <meta property="og:image" content="https://YOUR-DOMAIN/assets/images/og-cover.jpg" />
+  -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Julian Zachar-Fink — Mechanical Engineering Portfolio" />
+  <meta property="og:description" content="Mechanical design and software engineering projects from Aalborg University's Problem Based Learning programme." />
+  <meta name="twitter:card"       content="summary_large_image" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#08090a" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="styles/home.css" />
-</head>
-<body class="cosmic-bg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Public+Sans:wght@400;500;600;700&display=swap" />
 
-  <div class="star-field" aria-hidden="true"></div>
+  <!-- Separate <link> tags, not @import: they download in parallel. -->
+  <link rel="stylesheet" href="styles/variables.css" />
+  <link rel="stylesheet" href="styles/global.css" />
+  <link rel="stylesheet" href="styles/site.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="sheet-grid" aria-hidden="true"></div>
 
   <!-- =========================================================
-       NAV
+       HEADER
        ========================================================= -->
-  <header class="glass-nav" style="position: sticky; top: 0; z-index: 50;">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-logo">JZF</a>
-      <nav aria-label="Main navigation">
-        <ul class="nav-links">
-          <li><a href="index.html#about" aria-current="page">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="certifications.html">Certifications</a></li>
-          <li><a href="experience.html">Experience</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-      <a href="contact.html" class="btn-primary">Get in Touch</a>
-      <button class="nav-hamburger" aria-label="Open navigation" aria-expanded="false">
+  <header class="site-header">
+    <div class="nav">
+      <a href="index.html" class="nav__logo">JZF <span>/ Portfolio</span></a>
+
+      <div class="nav__menu" id="nav-menu">
+        <nav aria-label="Main">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="index.html" aria-current="page">Index</a></li>
+            <li><a class="nav__link" href="projects.html">Work</a></li>
+            <li><a class="nav__link" href="certifications.html">Credentials</a></li>
+            <li><a class="nav__link" href="experience.html">Experience</a></li>
+            <li><a class="nav__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="contact.html" class="btn btn--primary nav__cta-mobile">Get in touch</a>
+      </div>
+
+      <a href="contact.html" class="btn btn--primary nav__cta-desktop">Get in touch</a>
+
+      <button class="nav__toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <main style="position: relative; z-index: 10;">
+  <main class="site-main" id="main">
 
     <!-- =====================================================
-         HERO
+         HERO — set as an engineering drawing title block
          ===================================================== -->
-    <section class="hero section-container" id="about">
-      <div class="hero__grid">
+    <section class="hero container" aria-labelledby="hero-name">
+      <div class="hero__sheet">
 
-        <div class="hero__content">
-          <p class="hero__eyebrow">Mechanical Engineering Student</p>
-          <h1 class="hero__name">Julian Zachar-Fink</h1>
-          <p class="hero__title">Mechanical Engineering Student at Aalborg University</p>
-          <p class="hero__bio">
-            Mechanical Engineering student at Aalborg University. Dedicated to strong
-            teamwork and real-life problem solving through the Problem Based Learning model.
-          </p>
+        <div class="hero__grid">
+          <div>
+            <p class="mono" style="color: var(--c-accent);">Mechanical Engineering Student</p>
 
-          <div class="hero__credentials">
-            <!-- ADD NEW CREDENTIAL TAGS INSIDE THIS DIV -->
-            <div class="credential-tag">
-              <span class="credential-tag__title">Model Student</span>
-              <span class="credential-tag__subtitle">Academic Excellence</span>
+            <h1 class="hero__name" id="hero-name">
+              Julian
+              <em>Zachar-Fink</em>
+            </h1>
+
+            <p class="hero__role">Aalborg University &middot; Problem Based Learning</p>
+
+            <p class="hero__bio">
+              Dedicated to strong teamwork and real-life problem solving through the
+              Problem Based Learning model — taking projects from analysis and
+              calculation through to a working prototype.
+            </p>
+
+            <div class="hero__actions">
+              <a href="projects.html" class="btn btn--primary">
+                View work
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+              <a href="contact.html" class="btn btn--ghost">Get in touch</a>
             </div>
-            <div class="credential-tag">
-              <span class="credential-tag__title">AAU PBL</span>
-              <span class="credential-tag__subtitle">Model Expertise</span>
-            </div>
-            <div class="credential-tag">
-              <span class="credential-tag__title">Harvard CS50</span>
-              <span class="credential-tag__subtitle">Python Certified</span>
-            </div>
-            <!-- END CREDENTIAL TAGS -->
           </div>
 
-          <div class="hero__actions">
-            <a href="projects.html" class="btn-primary">View Projects</a>
-            <a href="contact.html" class="btn-ghost">Let's Connect</a>
-          </div>
-        </div>
-
-        <div class="hero__image-wrap">
-          <img
-            src="assets/images/profile.jpg"
-            alt="Julian Zachar-Fink, Mechanical Engineering student at Aalborg University"
-            class="hero__image"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-          <div class="hero__image-placeholder" style="display: none;" aria-hidden="true">
-            📷 Photo coming soon
-          </div>
-        </div>
-
-      </div>
-
-      <div class="scroll-indicator" aria-hidden="true">
-        <div class="scroll-indicator__line"></div>
-        <span>Scroll</span>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         PHILOSOPHY QUOTE
-         ===================================================== -->
-    <section class="section-container" style="padding-block: var(--space-6);" aria-label="Philosophy">
-      <div class="glass-card" style="padding: var(--space-8); text-align: center;" data-animate="fade-up">
-        <p style="font-family: var(--font-serif); font-size: var(--text-xl); font-style: italic; color: var(--color-on-surface-variant); max-width: 680px; margin-inline: auto; line-height: 1.7;">
-          "My approach combines technical expertise with creative problem-solving, ensuring
-          that every project I work on delivers exceptional results."
-        </p>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         FEATURED PROJECTS (2 highlights)
-         ===================================================== -->
-    <section class="section-container" id="projects" style="padding-block: var(--space-10);" aria-labelledby="featured-heading">
-      <p class="section-eyebrow" data-animate="fade-up">Highlights</p>
-      <h2 class="section-heading" id="featured-heading" data-animate="fade-up">Featured Projects</h2>
-      <p class="section-subheading" data-animate="fade-up">
-        A selection of recent engineering and software work.
-      </p>
-
-      <div class="cards-grid">
-
-        <!-- Highlight 1: Trash Compactor -->
-        <article class="glass-card" data-animate="fade-up" style="display: flex; flex-direction: column;">
-          <div class="project-card__image-wrap">
+          <figure class="hero__portrait">
             <img
-              src="assets/images/MP2Img.png"
-              alt="Residential trash compactor prototype — 2nd semester AAU project"
-              class="project-card__image"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              src="assets/images/profile.jpg"
+              alt="Julian Zachar-Fink"
+              width="680" height="850"
+              fetchpriority="high" decoding="async"
             />
-            <div class="project-card__image-placeholder" style="display: none;" aria-hidden="true">
-              📐 Project image
-            </div>
+            <figcaption>Fig. 01 &mdash; Portrait</figcaption>
+          </figure>
+        </div>
+
+        <!-- Title block: the framed data strip on a drawing sheet -->
+        <dl class="title-block">
+          <div class="title-block__cell">
+            <dt class="title-block__key">Discipline</dt>
+            <dd class="title-block__val">Mechanical Eng.</dd>
           </div>
-          <div class="project-card__body">
-            <p class="project-card__category">Mechanical Engineering</p>
-            <h3 class="project-card__title">2nd Semester: Trash Compactor</h3>
-            <p class="project-card__desc">
-              Analysis, design, and calculation of a residential trash compactor prototype.
-              Focused on mechanical efficiency, compaction force calculations, and outsourcing
-              of custom manufactured components.
+          <div class="title-block__cell">
+            <dt class="title-block__key">Institution</dt>
+            <dd class="title-block__val">Aalborg Univ.</dd>
+          </div>
+          <div class="title-block__cell">
+            <dt class="title-block__key">Method</dt>
+            <dd class="title-block__val">PBL</dd>
+          </div>
+          <div class="title-block__cell">
+            <dt class="title-block__key">Status</dt>
+            <dd class="title-block__val" style="color: var(--c-signal);">Open to interns.</dd>
+          </div>
+        </dl>
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SELECTED WORK
+         ===================================================== -->
+    <section class="container section" id="work" aria-labelledby="work-heading">
+      <header class="section-head" data-animate>
+        <p class="eyebrow">Selected work</p>
+        <h2 class="h-section" id="work-heading">Projects, start to prototype</h2>
+        <p class="lede">
+          Each project runs the full route: problem analysis, calculation, design,
+          and manufacture or implementation.
+        </p>
+      </header>
+
+      <div class="work-grid">
+
+        <!-- MP-02 — Trash Compactor -->
+        <article class="panel panel--interactive panel--marked work-card" data-animate>
+          <div class="work-card__rail">
+            <span class="work-card__id">MP-02</span>
+            <span class="work-card__discipline">Mechanical</span>
+          </div>
+          <div class="work-card__figure">
+            <img
+              src="assets/images/MP2Img.jpg"
+              alt="Residential trash compactor prototype developed in the 2nd semester at Aalborg University"
+              width="1400" height="1120" loading="lazy" decoding="async"
+            />
+          </div>
+          <div class="work-card__body">
+            <h3 class="work-card__title">
+              <a href="project/trash-compactor.html">Residential Trash Compactor</a>
+            </h3>
+            <p class="work-card__summary">
+              Analysis, design and calculation of a residential trash compactor prototype —
+              compaction force, mechanical efficiency, user safety, and the outsourcing of
+              custom manufactured components.
             </p>
-            <div class="project-card__tags">
+            <dl class="spec">
+              <dt>Semester</dt><dd>02</dd>
+              <dt>Scope</dt><dd>Analysis &middot; Design &middot; Build</dd>
+            </dl>
+            <div class="tag-row">
               <span class="tag">SolidWorks</span>
-              <span class="tag">Mechanical Calculation</span>
-              <span class="tag">Material Selection</span>
+              <span class="tag">Mech. calculation</span>
+              <span class="tag">Material selection</span>
             </div>
-            <div class="project-card__footer">
-              <a href="projects.html" class="project-card__link">
-                See all projects
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
-                  <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+            <div class="work-card__footer">
+              <span class="link-arrow">
+                Read case
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
                 </svg>
-              </a>
+              </span>
             </div>
           </div>
         </article>
 
-        <!-- Highlight 2: CS50 Python -->
-        <article class="glass-card" data-animate="fade-up" style="display: flex; flex-direction: column;">
-          <div class="project-card__image-wrap">
-            <div class="project-card__image-placeholder" style="background: rgba(51, 214, 204, 0.04);" aria-label="CS50 Python project">
-              <span style="font-size: 56px;">🐍</span>
+        <!-- MP-03 — Towpreg Machine -->
+        <article class="panel panel--interactive panel--marked work-card" data-animate>
+          <div class="work-card__rail">
+            <span class="work-card__id">MP-03</span>
+            <span class="work-card__discipline">Mechanical</span>
+          </div>
+          <div class="work-card__figure">
+            <div class="figure-empty">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="1" /><path d="M3 15l5-5 4 4 3-3 6 6" /><circle cx="8.5" cy="8.5" r="1.5" />
+              </svg>
+              <span>No figure on file</span>
             </div>
           </div>
-          <div class="project-card__body">
-            <p class="project-card__category">Software Engineering</p>
-            <h3 class="project-card__title">CS50 Python Final Project</h3>
-            <p class="project-card__desc">
-              Comprehensive Python application developed for Harvard's CS50P course.
-              Demonstrates structured problem solving, data structures, and unit testing.
+          <div class="work-card__body">
+            <h3 class="work-card__title">
+              <a href="project/towpreg-machine.html">Towpreg Machine</a>
+            </h3>
+            <p class="work-card__summary">
+              A desktop machine that consistently impregnates carbon fibre tows with resin
+              for composite manufacturing testing — focused on uniform resin distribution
+              and the fibre guiding system.
             </p>
-            <div class="project-card__tags">
-              <span class="tag">Python</span>
-              <span class="tag">Unit Testing</span>
-              <span class="tag">Harvard CS50</span>
+            <dl class="spec">
+              <dt>Semester</dt><dd>03</dd>
+              <dt>Scope</dt><dd>Design &middot; Prototype</dd>
+            </dl>
+            <div class="tag-row">
+              <span class="tag">SolidWorks</span>
+              <span class="tag">Composites</span>
+              <span class="tag">Machine design</span>
             </div>
-            <div class="project-card__footer">
-              <a href="projects.html" class="project-card__link">
-                See all projects
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
-                  <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+            <div class="work-card__footer">
+              <span class="link-arrow">
+                Read case
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
                 </svg>
-              </a>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- SP-01 — CS50P -->
+        <article class="panel panel--interactive panel--marked work-card" data-animate>
+          <div class="work-card__rail">
+            <span class="work-card__id">SP-01</span>
+            <span class="work-card__discipline">Software</span>
+          </div>
+          <div class="work-card__figure">
+            <div class="figure-empty">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="8 6 3 12 8 18" /><polyline points="16 6 21 12 16 18" />
+              </svg>
+              <span>Source on GitHub</span>
+            </div>
+          </div>
+          <div class="work-card__body">
+            <h3 class="work-card__title">
+              <a href="project/cs50p-final.html">CS50P Final Project</a>
+            </h3>
+            <p class="work-card__summary">
+              A Python application built for Harvard's CS50P, demonstrating structured
+              problem solving, data structures, unit testing and clean code practice.
+            </p>
+            <dl class="spec">
+              <dt>Issuer</dt><dd>Harvard CS50</dd>
+              <dt>Scope</dt><dd>Application &middot; Tests</dd>
+            </dl>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Unit testing</span>
+              <span class="tag">SQL</span>
+            </div>
+            <div class="work-card__footer">
+              <span class="link-arrow">
+                Read case
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
+                </svg>
+              </span>
             </div>
           </div>
         </article>
 
       </div>
 
-      <!-- CTA to full projects page -->
-      <div style="text-align: center; margin-top: var(--space-6);" data-animate="fade-up">
-        <a href="projects.html" class="btn-ghost" style="display: inline-flex; align-items: center; gap: 8px;">
-          View All Projects
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <line x1="5" y1="12" x2="19" y2="12"/>
-            <polyline points="12 5 19 12 12 19"/>
+      <div style="margin-top: var(--space-6);" data-animate>
+        <a href="projects.html" class="btn btn--ghost">
+          All projects
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CAPABILITIES
+         ===================================================== -->
+    <section class="container section" id="capabilities" aria-labelledby="cap-heading">
+      <header class="section-head" data-animate>
+        <p class="eyebrow">Capabilities</p>
+        <h2 class="h-section" id="cap-heading">What I work with</h2>
+      </header>
+
+      <div class="cap-grid">
+        <div class="cap-group" data-animate>
+          <h3 class="cap-group__title">Mechanical design</h3>
+          <ul class="cap-group__list">
+            <li>SolidWorks &mdash; part, assembly, drawing</li>
+            <li>Mechanical calculation &amp; force analysis</li>
+            <li>Material selection</li>
+            <li>Machine design &amp; prototyping</li>
+            <li>Composite materials</li>
+            <li>Outsourcing custom components</li>
+          </ul>
+        </div>
+
+        <div class="cap-group" data-animate>
+          <h3 class="cap-group__title">Software</h3>
+          <ul class="cap-group__list">
+            <li>Python</li>
+            <li>Unit testing &amp; clean code (PEP-8)</li>
+            <li>SQL</li>
+            <li>HTML, CSS, JavaScript</li>
+            <li>AI agent development</li>
+            <li>Git &amp; continuous deployment</li>
+          </ul>
+        </div>
+
+        <div class="cap-group" data-animate>
+          <h3 class="cap-group__title">Method &amp; process</h3>
+          <ul class="cap-group__list">
+            <li>Problem Based Learning (AAU)</li>
+            <li>Scrum &mdash; Professional Scrum Master I</li>
+            <li>Systems innovation (AAU ProLab)</li>
+            <li>Problem &amp; project design</li>
+            <li>Leadership &amp; team development</li>
+            <li>Interdisciplinary collaboration</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CTA
+         ===================================================== -->
+    <section class="container" aria-labelledby="cta-heading">
+      <div class="cta-band" data-animate>
+        <div>
+          <p class="cta-band__title" id="cta-heading">Open to internships &amp; collaboration</p>
+          <p class="cta-band__text">
+            If you have an engineering problem worth solving, I'd like to hear about it.
+          </p>
+        </div>
+        <a href="contact.html" class="btn btn--primary">
+          Start a conversation
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
           </svg>
         </a>
       </div>
@@ -208,22 +360,51 @@
   <!-- =========================================================
        FOOTER
        ========================================================= -->
-  <footer class="site-footer section-container">
-    <div class="footer__inner">
-      <div>
-        <p class="footer__brand-name">Julian Zachar-Fink</p>
-        <p class="footer__brand-subtitle">Mechanical Engineering Student · Aalborg University</p>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__name">Julian Zachar-Fink</p>
+          <p class="footer__role">Mechanical Engineering student at Aalborg University, working through the Problem Based Learning model.</p>
+        </div>
+
+        <div>
+          <p class="footer__col-title">Site</p>
+          <div class="footer__links">
+            <a href="projects.html">Work</a>
+            <a href="certifications.html">Credentials</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer__col-title">Elsewhere</p>
+          <div class="footer__links">
+            <a href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/" target="_blank" rel="noopener noreferrer">
+              LinkedIn
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" /><polyline points="7 7 17 7 17 17" />
+              </svg>
+            </a>
+            <a href="https://github.com/julianklunker" target="_blank" rel="noopener noreferrer">
+              GitHub
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" /><polyline points="7 7 17 7 17 17" />
+              </svg>
+            </a>
+            <a href="mailto:Julianzf03@gmail.com">Julianzf03@gmail.com</a>
+          </div>
+        </div>
       </div>
-      <nav class="footer__links" aria-label="Footer navigation">
-        <a href="projects.html">Projects</a>
-        <a href="certifications.html">Certifications</a>
-        <a href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <p class="footer__copy">© 2025 Julian Zachar-Fink. All rights reserved.</p>
+
+      <div class="footer__base">
+        <p class="mono">&copy; 2026 Julian Zachar-Fink</p>
+        <p class="mono">Aalborg, Denmark</p>
+      </div>
     </div>
   </footer>
 
-  <script src="js/transitions.js"></script>
+  <script src="js/transitions.js" defer></script>
 </body>
 </html>

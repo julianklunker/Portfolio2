@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="CS50P final project — a Python application built for Harvard's Introduction to Programming with Python, by Julian Zachar-Fink." />
+  <title>CS50P Final Project — Julian Zachar-Fink</title>
+
+  <meta property="og:type"        content="article" />
+  <meta property="og:title"       content="CS50P Final Project — SP-01" />
+  <meta property="og:description" content="A Python application built for Harvard's CS50P, with unit testing and clean code practice." />
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#08090a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Public+Sans:wght@400;500;600;700&display=swap" />
+
+  <link rel="stylesheet" href="../styles/variables.css" />
+  <link rel="stylesheet" href="../styles/global.css" />
+  <link rel="stylesheet" href="../styles/site.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="sheet-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="nav">
+      <a href="../index.html" class="nav__logo">JZF <span>/ Portfolio</span></a>
+
+      <div class="nav__menu" id="nav-menu">
+        <nav aria-label="Main">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="../index.html">Index</a></li>
+            <li><a class="nav__link" href="../projects.html" aria-current="page">Work</a></li>
+            <li><a class="nav__link" href="../certifications.html">Credentials</a></li>
+            <li><a class="nav__link" href="../experience.html">Experience</a></li>
+            <li><a class="nav__link" href="../contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="../contact.html" class="btn btn--primary nav__cta-mobile">Get in touch</a>
+      </div>
+
+      <a href="../contact.html" class="btn btn--primary nav__cta-desktop">Get in touch</a>
+
+      <button class="nav__toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main" id="main">
+
+    <article class="container">
+
+      <header class="detail-header">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Index</a>
+          <span aria-hidden="true">/</span>
+          <a href="../projects.html">Work</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">SP-01</span>
+        </nav>
+
+        <p class="eyebrow">Software &middot; SP-01</p>
+        <h1 class="detail-title">CS50P Final Project</h1>
+
+        <p class="lede">
+          The capstone application for Harvard's <em>Introduction to Programming with
+          Python</em> — built to be read, tested and maintained, not just to run.
+        </p>
+
+        <div class="detail-actions">
+          <a href="https://github.com/me50/julianklunker/tree/cs50/problems/2022/python/project"
+             class="btn btn--primary" target="_blank" rel="noopener noreferrer">
+            View source
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7" /><polyline points="7 7 17 7 17 17" />
+            </svg>
+          </a>
+          <a href="../certifications.html" class="btn btn--ghost">Certificate</a>
+        </div>
+      </header>
+
+      <dl class="detail-spec">
+        <div><dt>Issuer</dt><dd>Harvard CS50</dd></div>
+        <div><dt>Course</dt><dd>CS50P</dd></div>
+        <div><dt>Language</dt><dd>Python</dd></div>
+        <div><dt>Completed</dt><dd>2022</dd></div>
+      </dl>
+
+      <div class="detail-layout">
+
+        <nav class="detail-toc" aria-label="On this page">
+          <a href="#brief">Brief</a>
+          <a href="#approach">Approach</a>
+          <a href="#outcome">Outcome</a>
+        </nav>
+
+        <div class="detail-body">
+
+          <section id="brief">
+            <h2>Brief</h2>
+            <div class="prose">
+              <p>
+                CS50P closes with an open final project: the student defines the problem
+                and delivers a working Python program together with its tests and
+                documentation. The grading weight sits on structure and correctness
+                rather than on scope.
+              </p>
+            </div>
+
+            <!-- TODO: fill in — describe what the application actually does. This is
+                 the one thing missing from this page. Two or three sentences on the
+                 problem it solves and how someone uses it. -->
+          </section>
+
+          <section id="approach">
+            <h2>Approach</h2>
+            <ul class="bullets">
+              <li><span><strong>Structured problem solving.</strong> The problem was decomposed into functions with single responsibilities before implementation began.</span></li>
+              <li><span><strong>Data structures.</strong> Data modelled with the structure that fits the access pattern rather than defaulting to a list of dictionaries.</span></li>
+              <li><span><strong>Unit testing.</strong> Test functions written against the public behaviour of each unit, so a refactor is verifiable rather than hopeful.</span></li>
+              <li><span><strong>Clean code.</strong> Written to <strong>PEP-8</strong>, with naming and layout chosen for the next reader.</span></li>
+              <li><span><strong>SQL.</strong> Persistence handled through SQL rather than ad-hoc file formats.</span></li>
+            </ul>
+          </section>
+
+          <section id="outcome">
+            <h2>Outcome</h2>
+            <div class="prose">
+              <p>
+                Completed and submitted, earning the
+                <a href="../certifications.html">CS50P certificate</a> from Harvard
+                University. The source is public on GitHub.
+              </p>
+              <p>
+                The habits from this course — decompose first, test the behaviour, write
+                for the next reader — carry directly into the engineering software work I
+                do now.
+              </p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+
+      <nav class="detail-nav" aria-label="Project navigation">
+        <a href="portfolio-site.html">
+          <span class="detail-nav__dir">Previous</span>
+          <span class="detail-nav__title">Engineering Portfolio Website</span>
+        </a>
+        <a href="trash-compactor.html">
+          <span class="detail-nav__dir">Next</span>
+          <span class="detail-nav__title">Residential Trash Compactor</span>
+        </a>
+      </nav>
+
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__name">Julian Zachar-Fink</p>
+          <p class="footer__role">Mechanical Engineering student at Aalborg University, working through the Problem Based Learning model.</p>
+        </div>
+        <div>
+          <p class="footer__col-title">Site</p>
+          <div class="footer__links">
+            <a href="../projects.html">Work</a>
+            <a href="../certifications.html">Credentials</a>
+            <a href="../experience.html">Experience</a>
+            <a href="../contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__col-title">Elsewhere</p>
+          <div class="footer__links">
+            <a href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/julianklunker" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="mailto:Julianzf03@gmail.com">Julianzf03@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__base">
+        <p class="mono">&copy; 2026 Julian Zachar-Fink</p>
+        <p class="mono">Aalborg, Denmark</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/transitions.js" defer></script>
+</body>
+</html>

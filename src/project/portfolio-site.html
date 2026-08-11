@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Engineering portfolio website — a dependency-free static site with a token-driven design system, deployed from Git on every push." />
+  <title>Engineering Portfolio Website — Julian Zachar-Fink</title>
+
+  <meta property="og:type"        content="article" />
+  <meta property="og:title"       content="Engineering Portfolio Website — SP-02" />
+  <meta property="og:description" content="A dependency-free static site with a token-driven design system, deployed from Git." />
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#08090a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Public+Sans:wght@400;500;600;700&display=swap" />
+
+  <link rel="stylesheet" href="../styles/variables.css" />
+  <link rel="stylesheet" href="../styles/global.css" />
+  <link rel="stylesheet" href="../styles/site.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="sheet-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="nav">
+      <a href="../index.html" class="nav__logo">JZF <span>/ Portfolio</span></a>
+
+      <div class="nav__menu" id="nav-menu">
+        <nav aria-label="Main">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="../index.html">Index</a></li>
+            <li><a class="nav__link" href="../projects.html" aria-current="page">Work</a></li>
+            <li><a class="nav__link" href="../certifications.html">Credentials</a></li>
+            <li><a class="nav__link" href="../experience.html">Experience</a></li>
+            <li><a class="nav__link" href="../contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="../contact.html" class="btn btn--primary nav__cta-mobile">Get in touch</a>
+      </div>
+
+      <a href="../contact.html" class="btn btn--primary nav__cta-desktop">Get in touch</a>
+
+      <button class="nav__toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main" id="main">
+
+    <article class="container">
+
+      <header class="detail-header">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Index</a>
+          <span aria-hidden="true">/</span>
+          <a href="../projects.html">Work</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">SP-02</span>
+        </nav>
+
+        <p class="eyebrow">Web &middot; SP-02</p>
+        <h1 class="detail-title">Engineering Portfolio Website</h1>
+
+        <p class="lede">
+          This site. No framework, no build step, no runtime dependencies — a static
+          site with a token-driven design system that deploys straight from Git.
+        </p>
+
+        <div class="detail-actions">
+          <span class="chip chip--live">Live — you're on it</span>
+        </div>
+      </header>
+
+      <dl class="detail-spec">
+        <div><dt>Stack</dt><dd>HTML / CSS / JS</dd></div>
+        <div><dt>Framework</dt><dd>None</dd></div>
+        <div><dt>Build step</dt><dd>None</dd></div>
+        <div><dt>Host</dt><dd>Netlify</dd></div>
+        <div><dt>Deploy</dt><dd>Git push</dd></div>
+      </dl>
+
+      <div class="detail-layout">
+
+        <nav class="detail-toc" aria-label="On this page">
+          <a href="#brief">Brief</a>
+          <a href="#design">Design</a>
+          <a href="#build">Build</a>
+          <a href="#outcome">Outcome</a>
+        </nav>
+
+        <div class="detail-body">
+
+          <section id="brief">
+            <h2>Brief</h2>
+            <div class="prose">
+              <p>
+                A portfolio has one job: let someone decide, quickly, whether the person
+                behind it can do the work. That argues for a site that loads instantly,
+                reads cleanly on a phone, and stays easy enough to update that new
+                projects actually get added.
+              </p>
+              <p>
+                The constraint I set was <strong>no framework and no build step</strong>.
+                A static portfolio does not need a bundler, and anything requiring a
+                toolchain is something that can break between now and the next time I
+                want to add a project.
+              </p>
+            </div>
+          </section>
+
+          <section id="design">
+            <h2>Design</h2>
+            <div class="prose">
+              <p>
+                The visual language is borrowed from engineering drawings, because that
+                is the work: a faint CAD grid instead of decoration, a title block in
+                place of a hero banner, registration marks on the corners of panels, and
+                monospaced type carrying every piece of data — semester numbers, dates,
+                part IDs, tools.
+              </p>
+              <p>
+                One accent colour does all the interactive work. Corners are near-square.
+                Every project card is laid out as a spec sheet rather than a paragraph,
+                so it can be scanned rather than read.
+              </p>
+            </div>
+
+            <h3>Design tokens</h3>
+            <div class="prose">
+              <p>
+                Colour, type scale, spacing, radii and motion live in a single
+                <code>variables.css</code> token file. No component stylesheet hardcodes
+                a value, so a change to the system propagates everywhere at once.
+              </p>
+            </div>
+          </section>
+
+          <section id="build">
+            <h2>Build</h2>
+            <ul class="bullets">
+              <li><span><strong>Semantic HTML.</strong> Landmarks, headings in order, and a skip link on every page.</span></li>
+              <li><span><strong>Fluid typography.</strong> Every size interpolates with the viewport via <code>clamp()</code>, so there is no size that only works at one width.</span></li>
+              <li><span><strong>Motion, gated.</strong> Every animation sits behind <code>prefers-reduced-motion</code>, including smooth scrolling.</span></li>
+              <li><span><strong>Vanilla JS.</strong> One file: scroll reveal via <code>IntersectionObserver</code>, the mobile menu, image fallbacks and form state. No dependencies.</span></li>
+              <li><span><strong>Parallel CSS.</strong> Stylesheets load as separate <code>&lt;link&gt;</code> tags rather than a chain of <code>@import</code>s, so nothing waits on anything else.</span></li>
+              <li><span><strong>Continuous deployment.</strong> A push to <code>main</code> ships to production in about a minute.</span></li>
+            </ul>
+          </section>
+
+          <section id="outcome">
+            <h2>Outcome</h2>
+            <div class="prose">
+              <p>
+                A site with no dependencies to update, no build to break, and a design
+                system that makes adding a project a matter of copying one card.
+              </p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+
+      <nav class="detail-nav" aria-label="Project navigation">
+        <a href="towpreg-machine.html">
+          <span class="detail-nav__dir">Previous</span>
+          <span class="detail-nav__title">Towpreg Machine</span>
+        </a>
+        <a href="cs50p-final.html">
+          <span class="detail-nav__dir">Next</span>
+          <span class="detail-nav__title">CS50P Final Project</span>
+        </a>
+      </nav>
+
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__name">Julian Zachar-Fink</p>
+          <p class="footer__role">Mechanical Engineering student at Aalborg University, working through the Problem Based Learning model.</p>
+        </div>
+        <div>
+          <p class="footer__col-title">Site</p>
+          <div class="footer__links">
+            <a href="../projects.html">Work</a>
+            <a href="../certifications.html">Credentials</a>
+            <a href="../experience.html">Experience</a>
+            <a href="../contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__col-title">Elsewhere</p>
+          <div class="footer__links">
+            <a href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/julianklunker" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="mailto:Julianzf03@gmail.com">Julianzf03@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__base">
+        <p class="mono">&copy; 2026 Julian Zachar-Fink</p>
+        <p class="mono">Aalborg, Denmark</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/transitions.js" defer></script>
+</body>
+</html>

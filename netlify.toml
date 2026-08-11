@@ -1,13 +1,52 @@
 # Netlify configuration
-# publish = "src" means Netlify serves files from the src/ folder as the web root.
-# No build command is needed — this is plain static HTML.
+#
+# publish = "src" makes Netlify serve the src/ folder as the web root.
+# No build command — this is plain static HTML.
 
 [build]
   publish = "src"
   command = ""
 
-# Safety-net redirect for any future client-side routing
-[[redirects]]
-  from   = "/*"
-  to     = "/index.html"
-  status = 200
+# NOTE: there is deliberately NO catch-all redirect here.
+#
+# The previous config had:
+#     from = "/*"  to = "/index.html"  status = 200
+# which is a single-page-app rewrite. On a multi-page static site it means
+# every unknown URL — a typo, a moved page, a missing PDF — silently returns
+# the homepage with HTTP 200. Search engines index duplicates, and broken
+# asset links look fine in a browser while serving HTML instead of the file.
+#
+# Netlify automatically serves src/404.html for unmatched paths, with a real
+# 404 status. That is the correct behaviour and needs no configuration.
+
+# --- Security headers ---------------------------------------------------
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options   = "nosniff"
+    X-Frame-Options          = "DENY"
+    Referrer-Policy          = "strict-origin-when-cross-origin"
+    Permissions-Policy       = "geolocation=(), camera=(), microphone=(), interest-cohort=()"
+
+# --- Caching ------------------------------------------------------------
+# HTML must revalidate so a deploy is visible immediately.
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Fingerprint-free assets: cache for a day, revalidate after.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
+
+[[headers]]
+  for = "/styles/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"
