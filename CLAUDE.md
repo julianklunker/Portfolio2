@@ -154,8 +154,9 @@ silent homepage with an HTTP 200.
 
 Search the repo for `TODO: fill in` — each one names what is needed. Current items:
 
-- **Live domain** — canonical URLs, Open Graph `og:url`/`og:image`, and the sitemap
-  line in `robots.txt` are all commented out pending the real domain.
+The live site is **https://julianzacharfink.com** (also served, unredirected, at
+`julianzacharfink.netlify.app`). Canonical tags point every page at the apex domain
+in its `.html` form, matching the site's internal links.
 - **Certificate images** — `cert-aau-prolab.jpg`, `cert-scrum-psm1.jpg`,
   `cert-ida-leadership.jpg` are referenced but not in the repo. They degrade to a
   styled placeholder, so nothing is broken.
