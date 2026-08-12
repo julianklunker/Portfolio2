@@ -75,40 +75,43 @@
         <h2 class="h-section" id="mech-heading">Mechanical engineering</h2>
       </header>
 
-      <!-- MECHANICAL PROJECT CARDS — add new cards inside this div -->
+      <!-- MECHANICAL PROJECT CARDS — add new cards inside this div.
+           Ordered newest first. IDs run MP-nn by semester. -->
       <div class="work-grid">
 
+        <!-- MP-04 — Plastic sorting machine -->
         <article class="panel panel--interactive panel--marked work-card" data-animate>
           <div class="work-card__rail">
-            <span class="work-card__id">MP-02</span>
-            <span class="work-card__discipline">Mechanical</span>
+            <span class="work-card__id">MP-04</span>
+            <span class="work-card__discipline">Mechanical &middot; Vision</span>
           </div>
           <div class="work-card__figure">
-            <img
-              src="assets/images/MP2Img.jpg"
-              alt="Residential trash compactor prototype developed in the 2nd semester at Aalborg University"
-              width="1400" height="1120" loading="lazy" decoding="async"
-            />
+            <div class="figure-empty">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="12" rx="1" /><path d="M7 7V5h10v2M6 19v2M18 19v2" /><circle cx="12" cy="13" r="2.5" />
+              </svg>
+              <span>Figure pending</span>
+            </div>
           </div>
           <div class="work-card__body">
             <h3 class="work-card__title">
-              <a href="project/trash-compactor.html">Residential Trash Compactor</a>
+              <a href="project/plastic-sorting-machine.html">Plastic Sorting Machine</a>
             </h3>
             <p class="work-card__summary">
-              Analysis, design and calculation of a residential trash compactor prototype.
-              Focused on mechanical efficiency and user safety — handling compaction force
-              calculations and the outsourcing of custom manufactured components.
+              A working prototype that identifies plastics by their spectral signature and
+              sorts them with delta robots — including the black plastics conventional
+              near-infrared sorting is blind to. Built by a six-person group.
             </p>
             <dl class="spec">
-              <dt>Semester</dt><dd>02</dd>
-              <dt>Scope</dt><dd>Analysis &middot; Design &middot; Build</dd>
-              <dt>Method</dt><dd>AAU PBL</dd>
+              <dt>Semester</dt><dd>04</dd>
+              <dt>Spectrum</dt><dd>380–1740 nm</dd>
+              <dt>Result</dt><dd>Sorts correctly</dd>
             </dl>
             <div class="tag-row">
-              <span class="tag">SolidWorks</span>
-              <span class="tag">Mech. calculation</span>
-              <span class="tag">Material selection</span>
-              <span class="tag">Outsourcing</span>
+              <span class="tag">Hyperspectral</span>
+              <span class="tag">Delta robots</span>
+              <span class="tag">FEA</span>
+              <span class="tag">PCA / SVM</span>
             </div>
             <div class="work-card__footer">
               <span class="link-arrow">
@@ -121,6 +124,7 @@
           </div>
         </article>
 
+        <!-- MP-03 — Towpreg machine -->
         <article class="panel panel--interactive panel--marked work-card" data-animate>
           <div class="work-card__rail">
             <span class="work-card__id">MP-03</span>
@@ -129,9 +133,9 @@
           <div class="work-card__figure">
             <div class="figure-empty">
               <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="3" width="18" height="18" rx="1" /><path d="M3 15l5-5 4 4 3-3 6 6" /><circle cx="8.5" cy="8.5" r="1.5" />
+                <circle cx="6" cy="8" r="3.5" /><circle cx="18" cy="16" r="3.5" /><path d="M6 11.5c0 6 12 0 12 1" />
               </svg>
-              <span>No figure on file</span>
+              <span>Figure pending</span>
             </div>
           </div>
           <div class="work-card__body">
@@ -139,20 +143,108 @@
               <a href="project/towpreg-machine.html">Towpreg Machine</a>
             </h3>
             <p class="work-card__summary">
-              Designed and prototyped a desktop machine that consistently impregnates carbon
-              fibre tows with resin for composite manufacturing testing. Focused on uniform
-              resin distribution and the design of the fibre guiding system.
+              Designed for <strong>FiberJoints</strong>, who could not buy towpreg because
+              every supplier's minimum order dwarfed their use. The machine impregnates
+              their own carbon fibre at roughly half the market price per metre.
             </p>
             <dl class="spec">
               <dt>Semester</dt><dd>03</dd>
-              <dt>Scope</dt><dd>Design &middot; Prototype</dd>
-              <dt>Method</dt><dd>AAU PBL</dd>
+              <dt>Client</dt><dd>FiberJoints</dd>
+              <dt>Cost</dt><dd>0.74 vs 1.30 kr/m</dd>
             </dl>
             <div class="tag-row">
               <span class="tag">SolidWorks</span>
               <span class="tag">Composites</span>
-              <span class="tag">Machine design</span>
-              <span class="tag">Aalborg PBL</span>
+              <span class="tag">FEA</span>
+              <span class="tag">Life cycle cost</span>
+            </div>
+            <div class="work-card__footer">
+              <span class="link-arrow">
+                Read case
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- MP-02 — Trash compactor -->
+        <article class="panel panel--interactive panel--marked work-card" data-animate>
+          <div class="work-card__rail">
+            <span class="work-card__id">MP-02</span>
+            <span class="work-card__discipline">Mechanical</span>
+          </div>
+          <div class="work-card__figure">
+            <img
+              src="assets/images/MP2Img.jpg"
+              alt="TRAS residential trash compactor developed in the 2nd semester at Aalborg University"
+              width="1400" height="1120" loading="lazy" decoding="async"
+            />
+          </div>
+          <div class="work-card__body">
+            <h3 class="work-card__title">
+              <a href="project/trash-compactor.html">Residential Trash Compactor</a>
+            </h3>
+            <p class="work-card__summary">
+              A household bin that compresses plastic waste to a third of its volume —
+              designed against a hard price ceiling, with the required compaction pressure
+              measured experimentally rather than assumed.
+            </p>
+            <dl class="spec">
+              <dt>Semester</dt><dd>02</dd>
+              <dt>Ratio</dt><dd>3:1 at 10 kPa</dd>
+              <dt>Cost</dt><dd>822 DKK to produce</dd>
+            </dl>
+            <div class="tag-row">
+              <span class="tag">SolidWorks</span>
+              <span class="tag">FEA</span>
+              <span class="tag">Gear design</span>
+              <span class="tag">Design for cost</span>
+            </div>
+            <div class="work-card__footer">
+              <span class="link-arrow">
+                Read case
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- MP-01 — Drone launch & landing system -->
+        <article class="panel panel--interactive panel--marked work-card" data-animate>
+          <div class="work-card__rail">
+            <span class="work-card__id">MP-01</span>
+            <span class="work-card__discipline">Mechanical</span>
+          </div>
+          <div class="work-card__figure">
+            <div class="figure-empty">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 18h20M5 18V9M19 18V9M5 11h14" /><path d="M8 6l4-3 4 3" />
+              </svg>
+              <span>Figure pending</span>
+            </div>
+          </div>
+          <div class="work-card__body">
+            <h3 class="work-card__title">
+              <a href="project/drone-launch-system.html">Drone Launch &amp; Landing System</a>
+            </h3>
+            <p class="work-card__summary">
+              A rail launcher and a bungee-cord catcher for a wildfire surveillance drone,
+              designed for terrain that offers no runway. Greece taken as the case study.
+            </p>
+            <dl class="spec">
+              <dt>Semester</dt><dd>01</dd>
+              <dt>Material</dt><dd>5083 aluminium</dd>
+              <dt>Scope</dt><dd>Design &middot; Analysis</dd>
+            </dl>
+            <div class="tag-row">
+              <span class="tag">SolidWorks</span>
+              <span class="tag">Force analysis</span>
+              <span class="tag">Material selection</span>
+              <span class="tag">Decision matrices</span>
             </div>
             <div class="work-card__footer">
               <span class="link-arrow">
@@ -292,16 +384,9 @@
 
       <div class="panel" data-animate>
         <ul>
-          <li style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--space-2); padding:var(--space-3) var(--card-padding); border-bottom:1px solid var(--c-rule);">
+          <li class="backlog-item">
             <span>
-              <span class="mono" style="color:var(--c-accent); margin-right:var(--space-2);">MP-04</span>
-              Plast Sorting Machine
-            </span>
-            <span class="chip chip--pending">Write-up pending</span>
-          </li>
-          <li style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--space-2); padding:var(--space-3) var(--card-padding);">
-            <span>
-              <span class="mono" style="color:var(--c-accent); margin-right:var(--space-2);">SP-03</span>
+              <span class="mono backlog-item__id">SP-03</span>
               AI Agent Development
             </span>
             <span class="chip chip--pending">Write-up pending</span>
@@ -334,7 +419,7 @@
       <div class="footer__grid">
         <div>
           <p class="footer__name">Julian Zachar-Fink</p>
-          <p class="footer__role">Mechanical Engineering student at Aalborg University, working through the Problem Based Learning model.</p>
+          <p class="footer__role">B.Sc. student in Mechanical and Manufacturing Engineering at Aalborg University, working through the Problem Based Learning model.</p>
         </div>
         <div>
           <p class="footer__col-title">Site</p>
@@ -360,13 +445,13 @@
                 <line x1="7" y1="17" x2="17" y2="7" /><polyline points="7 7 17 7 17 17" />
               </svg>
             </a>
-            <a href="mailto:Julianzf03@gmail.com">Julianzf03@gmail.com</a>
+            <a href="mailto:julianzf03@gmail.com">julianzf03@gmail.com</a>
           </div>
         </div>
       </div>
       <div class="footer__base">
         <p class="mono">&copy; 2026 Julian Zachar-Fink</p>
-        <p class="mono">Aalborg, Denmark</p>
+        <p class="mono">North Jutland, Denmark</p>
       </div>
     </div>
   </footer>

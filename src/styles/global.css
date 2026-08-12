@@ -175,6 +175,8 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+.mono--accent { color: var(--c-accent); }
+
 /* Section eyebrow: a rule, then a mono label. Reads as a
    drawing-sheet section callout. */
 .eyebrow {

@@ -149,6 +149,10 @@
   letter-spacing: 0.02em;
 }
 
+/* Teal is the status colour and is used here and nowhere else
+   in the hero — it marks availability, not decoration. */
+.title-block__val--signal { color: var(--c-signal); }
+
 @media (max-width: 900px) {
   .hero__grid { grid-template-columns: 1fr; }
   .hero__portrait { order: -1; max-width: 220px; margin-inline: 0; }
@@ -382,6 +386,14 @@
   color: var(--c-ink-muted);
   max-width: var(--measure);
 }
+
+.cert-card__desc a {
+  color: var(--c-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.cert-card__desc a:hover { color: var(--c-accent-bright); }
 
 .cert-card__meta {
   display: flex;
@@ -760,6 +772,27 @@
 @media (max-width: 560px) {
   .detail-nav { grid-template-columns: 1fr; }
   .detail-nav a:last-child { text-align: left; }
+}
+
+/* ============================================================
+   7b. BACKLOG LIST
+   Work that exists but isn't written up yet. Listed honestly
+   rather than shown as a card reading "coming soon".
+   ============================================================ */
+.backlog-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--card-padding);
+  border-bottom: 1px solid var(--c-rule);
+}
+.backlog-item:last-child { border-bottom: 0; }
+
+.backlog-item__id {
+  color: var(--c-accent);
+  margin-right: var(--space-2);
 }
 
 /* ============================================================

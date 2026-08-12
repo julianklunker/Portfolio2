@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Launch and landing system for a wildfire surveillance drone — 1st semester mechanical engineering project at Aalborg University." />
+  <title>Drone Launch &amp; Landing System — Julian Zachar-Fink</title>
+
+  <meta property="og:type"        content="article" />
+  <meta property="og:title"       content="Drone Launch &amp; Landing System — MP-01" />
+  <meta property="og:description" content="Electro-mechanical launch and catch systems for a wildfire surveillance drone operating without a runway." />
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#08090a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Public+Sans:wght@400;500;600;700&display=swap" />
+
+  <link rel="stylesheet" href="../styles/variables.css" />
+  <link rel="stylesheet" href="../styles/global.css" />
+  <link rel="stylesheet" href="../styles/site.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="sheet-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="nav">
+      <a href="../index.html" class="nav__logo">JZF <span>/ Portfolio</span></a>
+
+      <div class="nav__menu" id="nav-menu">
+        <nav aria-label="Main">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="../index.html">Index</a></li>
+            <li><a class="nav__link" href="../projects.html" aria-current="page">Work</a></li>
+            <li><a class="nav__link" href="../certifications.html">Credentials</a></li>
+            <li><a class="nav__link" href="../experience.html">Experience</a></li>
+            <li><a class="nav__link" href="../contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="../contact.html" class="btn btn--primary nav__cta-mobile">Get in touch</a>
+      </div>
+
+      <a href="../contact.html" class="btn btn--primary nav__cta-desktop">Get in touch</a>
+
+      <button class="nav__toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main" id="main">
+
+    <article class="container">
+
+      <header class="detail-header">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Index</a>
+          <span aria-hidden="true">/</span>
+          <a href="../projects.html">Work</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">MP-01</span>
+        </nav>
+
+        <p class="eyebrow">Mechanical &middot; MP-01</p>
+        <h1 class="detail-title">Drone Launch &amp; Landing System</h1>
+
+        <p class="lede">
+          A wildfire is cheapest to fight in its first minutes. This project designed the pair
+          of electro-mechanical systems that let a large surveillance drone take off and be
+          caught again — in terrain that offers no runway.
+        </p>
+
+        <div class="detail-actions">
+          <a href="../contact.html" class="btn btn--primary">Request the report</a>
+          <a href="../projects.html" class="btn btn--ghost">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="19" y1="12" x2="5" y2="12" /><polyline points="12 19 5 12 12 5" />
+            </svg>
+            All projects
+          </a>
+        </div>
+      </header>
+
+      <dl class="detail-spec">
+        <div><dt>Semester</dt><dd>01</dd></div>
+        <div><dt>Period</dt><dd>Autumn 2024</dd></div>
+        <div><dt>Group</dt><dd>3.001A &middot; 5 people</dd></div>
+        <div><dt>Supervisor</dt><dd>Lars R. Jensen</dd></div>
+        <div><dt>Outcome</dt><dd>Design &amp; analysis</dd></div>
+      </dl>
+
+      <div class="detail-layout">
+
+        <nav class="detail-toc" aria-label="On this page">
+          <a href="#brief">Brief</a>
+          <a href="#approach">Approach</a>
+          <a href="#systems">The systems</a>
+          <a href="#engineering">Engineering</a>
+        </nav>
+
+        <div class="detail-body">
+
+          <section id="brief">
+            <h2>Brief</h2>
+            <div class="prose">
+              <p>
+                The project began from how wildfires behave and spread, and from the fact that
+                early detection is the single largest lever on the damage they cause. A large
+                fixed-wing drone carrying an infrared camera can patrol for ignition — but a
+                fixed-wing aircraft needs a runway, and the terrain where it is most needed
+                offers none.
+              </p>
+              <p>
+                <strong>Greece</strong> was taken as the case, with its ecosystem, topography,
+                fire economics and working regulations framing the requirements. The task was
+                to design a matched pair of systems: one to accelerate the drone to flying
+                speed, and one to catch it on return.
+              </p>
+            </div>
+          </section>
+
+          <section id="approach">
+            <h2>Approach</h2>
+            <div class="prose">
+              <p>
+                The initiating problem was narrowed through problem analysis into a case, then
+                a formal problem statement. Each system got its own
+                <strong>function analysis</strong> with primary and secondary requirement
+                specifications, and concepts were generated and filtered through a
+                <strong>morphological analysis</strong>, a reference selection matrix, and a
+                <strong>weighted decision matrix</strong> before a concept was committed to.
+              </p>
+              <p>
+                A runway was explicitly evaluated against a launch-and-catch system as
+                alternatives, rather than assumed away — mobility of the equipment was itself
+                one of the deciding criteria.
+              </p>
+            </div>
+          </section>
+
+          <section id="systems">
+            <h2>The systems</h2>
+
+            <h3>Launcher</h3>
+            <div class="prose">
+              <p>
+                A long rail carrying the drone, with a pair of front legs for stability. An
+                electric motor and belt pulley accelerate the drone along the rail to release
+                speed.
+              </p>
+            </div>
+
+            <h3>Catcher</h3>
+            <div class="prose">
+              <p>
+                Two tall towers with a <strong>bungee cord</strong> strung between them, which
+                the returning drone flies into and which absorbs its energy. The towers are
+                stabilised with support cables.
+              </p>
+            </div>
+
+            <h3>Material</h3>
+            <div class="prose">
+              <p>
+                Both systems are built predominantly from <strong>5083 aluminium</strong>,
+                selected for being inexpensive, malleable and light — the last of which matters
+                directly, because equipment that has to be moved to the fire has to be movable.
+              </p>
+            </div>
+          </section>
+
+          <section id="engineering">
+            <h2>Engineering</h2>
+            <ul class="bullets">
+              <li><span><strong>Force analysis of the launch system</strong> — the rail, the front legs, and the spring forces involved in acceleration.</span></li>
+              <li><span><strong>Force analysis of the landing system</strong>, including the bungee cord that has to decelerate the drone without damaging it.</span></li>
+              <li><span><strong>Motor and battery pack sizing</strong> from the required acceleration.</span></li>
+              <li><span><strong>Material and alloy selection</strong> against cost, weight and workability.</span></li>
+              <li><span><strong>Full CAD in SolidWorks</strong>, with both systems tested against known forces and analytical formulae.</span></li>
+            </ul>
+
+            <h3>What I took from it</h3>
+            <ul class="bullets">
+              <li><span>My first full pass through the AAU Problem Based Learning cycle — from a broad societal problem down to a specific, defensible engineering brief.</span></li>
+              <li><span>Using selection matrices to justify a concept to someone else, rather than defending a preference after the fact.</span></li>
+              <li><span>Designing two systems that have to agree with each other about the same drone.</span></li>
+            </ul>
+
+            <!-- TODO: fill in — add CAD renders of the launcher and catcher to
+                 src/assets/images/ (e.g. MP1-launcher.jpg, MP1-catcher.jpg) and insert
+                 them as .detail-figure blocks. Figures are available in
+                 PDFs/MP_3_001A_P1 (1).pdf. -->
+          </section>
+
+        </div>
+      </div>
+
+      <nav class="detail-nav" aria-label="Project navigation">
+        <a href="portfolio-site.html">
+          <span class="detail-nav__dir">Previous</span>
+          <span class="detail-nav__title">Engineering Portfolio Website</span>
+        </a>
+        <a href="trash-compactor.html">
+          <span class="detail-nav__dir">Next</span>
+          <span class="detail-nav__title">Residential Trash Compactor</span>
+        </a>
+      </nav>
+
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__name">Julian Zachar-Fink</p>
+          <p class="footer__role">B.Sc. student in Mechanical and Manufacturing Engineering at Aalborg University, working through the Problem Based Learning model.</p>
+        </div>
+        <div>
+          <p class="footer__col-title">Site</p>
+          <div class="footer__links">
+            <a href="../projects.html">Work</a>
+            <a href="../certifications.html">Credentials</a>
+            <a href="../experience.html">Experience</a>
+            <a href="../contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__col-title">Elsewhere</p>
+          <div class="footer__links">
+            <a href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/julianklunker" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="mailto:julianzf03@gmail.com">julianzf03@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__base">
+        <p class="mono">&copy; 2026 Julian Zachar-Fink</p>
+        <p class="mono">North Jutland, Denmark</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/transitions.js" defer></script>
+</body>
+</html>

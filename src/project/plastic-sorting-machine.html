@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="G.O.O.N.E.R — a plastic sorting machine using hyperspectral imaging and delta robots. 4th semester mechanical engineering project at Aalborg University." />
+  <title>Plastic Sorting Machine (Hyperspectral Imaging) — Julian Zachar-Fink</title>
+
+  <meta property="og:type"        content="article" />
+  <meta property="og:title"       content="Plastic Sorting Machine using Hyperspectral Imaging — MP-04" />
+  <meta property="og:description" content="A working prototype that identifies plastic types by their spectral signature and sorts them with delta robots." />
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#08090a" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Public+Sans:wght@400;500;600;700&display=swap" />
+
+  <link rel="stylesheet" href="../styles/variables.css" />
+  <link rel="stylesheet" href="../styles/global.css" />
+  <link rel="stylesheet" href="../styles/site.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="sheet-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="nav">
+      <a href="../index.html" class="nav__logo">JZF <span>/ Portfolio</span></a>
+
+      <div class="nav__menu" id="nav-menu">
+        <nav aria-label="Main">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="../index.html">Index</a></li>
+            <li><a class="nav__link" href="../projects.html" aria-current="page">Work</a></li>
+            <li><a class="nav__link" href="../certifications.html">Credentials</a></li>
+            <li><a class="nav__link" href="../experience.html">Experience</a></li>
+            <li><a class="nav__link" href="../contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="../contact.html" class="btn btn--primary nav__cta-mobile">Get in touch</a>
+      </div>
+
+      <a href="../contact.html" class="btn btn--primary nav__cta-desktop">Get in touch</a>
+
+      <button class="nav__toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main" id="main">
+
+    <article class="container">
+
+      <header class="detail-header">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Index</a>
+          <span aria-hidden="true">/</span>
+          <a href="../projects.html">Work</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">MP-04</span>
+        </nav>
+
+        <p class="eyebrow">Mechanical &middot; MP-04</p>
+        <h1 class="detail-title">Plastic Sorting Machine using Hyperspectral Imaging</h1>
+
+        <p class="lede">
+          A working prototype that identifies plastics by their spectral signature and
+          sorts them with delta robots — including the black plastics that conventional
+          near-infrared sorting cannot see. Built by a six-person group as the 4th
+          semester project.
+        </p>
+
+        <div class="detail-actions">
+          <a href="https://github.com/julianklunker/MP4Projekt" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
+            Project repository
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7" /><polyline points="7 7 17 7 17 17" />
+            </svg>
+          </a>
+          <a href="../contact.html" class="btn btn--ghost">Request the report</a>
+        </div>
+      </header>
+
+      <dl class="detail-spec">
+        <div><dt>Semester</dt><dd>04</dd></div>
+        <div><dt>Period</dt><dd>Feb–May 2026</dd></div>
+        <div><dt>Group</dt><dd>4.012A &middot; 6 people</dd></div>
+        <div><dt>Supervisor</dt><dd>Mogens Hinge</dd></div>
+        <div><dt>Outcome</dt><dd>Working prototype</dd></div>
+      </dl>
+
+      <div class="detail-layout">
+
+        <nav class="detail-toc" aria-label="On this page">
+          <a href="#brief">Brief</a>
+          <a href="#how">How it works</a>
+          <a href="#build">The build</a>
+          <a href="#software">Vision &amp; software</a>
+          <a href="#results">Results</a>
+        </nav>
+
+        <div class="detail-body">
+
+          <section id="brief">
+            <h2>Brief</h2>
+            <div class="prose">
+              <p>
+                Most recycling facilities separate plastics by <strong>flotation</strong> —
+                floating buoyant polymers in water and skimming them off — usually combined
+                with near-infrared and visible-light cameras. That combination cannot
+                distinguish plastics that share a density, cannot separate polymers carrying
+                different additives, and is effectively blind to <strong>black plastics</strong>,
+                which absorb the near-infrared light the sensors depend on.
+              </p>
+              <p>
+                The project set out to prove that <strong>hyperspectral imaging</strong> paired
+                with robotics is a viable sorting technology, by building a prototype that
+                identifies and separates polymer types with high specificity — and to use that
+                prototype as a test rig for finding the practical problems the approach runs into.
+              </p>
+            </div>
+          </section>
+
+          <section id="how">
+            <h2>How it works</h2>
+            <div class="prose">
+              <p>
+                A standard camera samples three colour channels. A hyperspectral camera
+                samples a continuous spectrum from roughly <strong>380 nm to 1740 nm</strong>,
+                producing an image for every measured wavelength. Stacked together these form
+                a <em>hypercube</em>: two spatial axes, and a third spectral axis.
+              </p>
+              <p>
+                Because every material absorbs light in a characteristic pattern, the spectrum
+                at each pixel identifies what that pixel is made of. Spanning both the visible
+                and the near-infrared range means the system reads colour <em>and</em> material
+                — so black plastics are identifiable, and additives and impurities show up as
+                discrepancies against the pure-material spectrum.
+              </p>
+            </div>
+
+            <h3>The camera</h3>
+            <div class="prose">
+              <p>
+                The Qtechnology QT-5022 builds its data cube by
+                <strong>push-broom scanning</strong>: it captures one spatial line at a time
+                with the full spectrum for that line, then assembles successive lines into a
+                complete image as the conveyor moves the material past. Light passes through
+                a slit, is collimated, is split by a dispersive element, and lands on a 2D
+                detector where one axis is position along the slit and the other is wavelength.
+              </p>
+            </div>
+          </section>
+
+          <section id="build">
+            <h2>The build</h2>
+            <div class="prose">
+              <p>
+                The machine is built on an extruded aluminium profile frame, chosen so
+                dimensions could keep changing as the build progressed. A hard constraint of
+                <strong>900 mm maximum width</strong> was enforced throughout so the finished
+                machine would fit through a standard doorway.
+              </p>
+            </div>
+
+            <ul class="bullets">
+              <li><span><strong>Conveyor</strong> driven by a 0.18 kW geared motor through a 30:1 worm gear, with an Omron incremental rotary encoder tracking belt position so the vision system knows where each piece has travelled to.</span></li>
+              <li><span><strong>Two delta robots</strong> performing the physical pick-and-place into the correct container.</span></li>
+              <li><span><strong>Two halogen lamps</strong> providing the broad, continuous illumination spectrum hyperspectral imaging requires — LEDs have too spiky an emission spectrum for the job.</span></li>
+              <li><span><strong>A cast camera mount</strong>, verified by finite element analysis against strength data from a tensile test.</span></li>
+              <li><span><strong>A quick mount / dismount system</strong>, designed and tested so the rig can be reconfigured between experiments.</span></li>
+            </ul>
+
+            <p class="mono" style="margin-top: var(--space-3);">
+              My contribution spanned the mechanical construction and the FEA verification.
+            </p>
+          </section>
+
+          <section id="software">
+            <h2>Vision &amp; software</h2>
+            <div class="prose">
+              <p>
+                A hypercube is far too much data to classify raw, so the pipeline reduces it
+                before deciding. <strong>Principal component analysis</strong> compresses the
+                spectral axis down to the components that actually carry discriminating
+                information, and a <strong>support vector machine</strong> classifies each
+                pixel from those components into a polymer type.
+              </p>
+              <p>
+                The camera was calibrated, the sorting algorithm was trained and calibrated
+                against known samples, and classification results are passed as
+                <strong>G-code move commands</strong> to the delta robots — which is where the
+                machine's name comes from: the <em>G-code Operated Omnidirectional
+                Non-recyclables Extraction Robot</em>.
+              </p>
+            </div>
+          </section>
+
+          <section id="results">
+            <h2>Results</h2>
+            <div class="prose">
+              <p>
+                The prototype sorted plastics correctly by type — PET, PE and PP among them.
+                Material is fed onto the conveyor, scanned by the hyperspectral camera,
+                classified, and picked into the correct container by a robot arm. Absorption
+                lines identified in the captured spectra confirmed the camera can detect the
+                additives present in a plastic as well as the polymer itself.
+              </p>
+            </div>
+
+            <div class="result-grid">
+              <div class="result-card">
+                <p class="result-card__value">380&ndash;1740<span style="font-size: var(--t-sm);"> nm</span></p>
+                <span class="result-card__label">Spectral range</span>
+              </div>
+              <div class="result-card">
+                <p class="result-card__value">4.0</p>
+                <span class="result-card__label">Camera mount safety factor</span>
+              </div>
+              <div class="result-card">
+                <p class="result-card__value">2</p>
+                <span class="result-card__label">Delta robots</span>
+              </div>
+              <div class="result-card">
+                <p class="result-card__value">900<span style="font-size: var(--t-sm);"> mm</span></p>
+                <span class="result-card__label">Max width — fits a doorway</span>
+              </div>
+            </div>
+
+            <h3>Verification</h3>
+            <div class="prose">
+              <p>
+                The camera mount was simulated by finite element analysis using strength data
+                measured in a tensile test, with a convergence analysis to confirm the mesh had
+                settled. It carries the camera with a <strong>safety factor of 4</strong> — and
+                that figure was calculated using a camera mass higher than the real one.
+              </p>
+            </div>
+
+            <h3>What I took from it</h3>
+            <ul class="bullets">
+              <li><span>Building a machine where the mechanical design, the electrical system and the classifier all have to agree on timing — a belt encoder is what makes the vision result land on the right object.</span></li>
+              <li><span>Verifying a load-bearing part properly: tensile test for real material data, FEA, then a convergence analysis rather than trusting the first mesh.</span></li>
+              <li><span>Working in a six-person group against a fixed semester deadline on a prototype with no guarantee it would work.</span></li>
+            </ul>
+          </section>
+
+        </div>
+      </div>
+
+      <nav class="detail-nav" aria-label="Project navigation">
+        <a href="towpreg-machine.html">
+          <span class="detail-nav__dir">Previous</span>
+          <span class="detail-nav__title">Towpreg Machine</span>
+        </a>
+        <a href="cs50p-final.html">
+          <span class="detail-nav__dir">Next</span>
+          <span class="detail-nav__title">CS50P Final Project</span>
+        </a>
+      </nav>
+
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__name">Julian Zachar-Fink</p>
+          <p class="footer__role">B.Sc. student in Mechanical and Manufacturing Engineering at Aalborg University, working through the Problem Based Learning model.</p>
+        </div>
+        <div>
+          <p class="footer__col-title">Site</p>
+          <div class="footer__links">
+            <a href="../projects.html">Work</a>
+            <a href="../certifications.html">Credentials</a>
+            <a href="../experience.html">Experience</a>
+            <a href="../contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__col-title">Elsewhere</p>
+          <div class="footer__links">
+            <a href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/julianklunker" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="mailto:julianzf03@gmail.com">julianzf03@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__base">
+        <p class="mono">&copy; 2026 Julian Zachar-Fink</p>
+        <p class="mono">North Jutland, Denmark</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/transitions.js" defer></script>
+</body>
+</html>

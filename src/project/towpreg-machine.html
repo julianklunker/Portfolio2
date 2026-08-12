@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Towpreg machine — 3rd semester mechanical engineering project at Aalborg University. A desktop machine for impregnating carbon fibre tows with resin." />
+  <meta name="description" content="Towpreg machine for small-scale production — 3rd semester mechanical engineering project at Aalborg University, developed with composite company FiberJoints." />
   <title>Towpreg Machine — Julian Zachar-Fink</title>
 
   <meta property="og:type"        content="article" />
   <meta property="og:title"       content="Towpreg Machine — MP-03" />
-  <meta property="og:description" content="A desktop machine that consistently impregnates carbon fibre tows with resin for composite manufacturing testing." />
+  <meta property="og:description" content="A compact towpreg machine developed with FiberJoints, producing epoxy-impregnated carbon fibre at 0.74 kr/m against a 1.30 kr/m market price." />
 
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   <meta name="theme-color" content="#08090a" />
@@ -65,40 +65,42 @@
         </nav>
 
         <p class="eyebrow">Mechanical &middot; MP-03</p>
-        <h1 class="detail-title">Towpreg Machine</h1>
+        <h1 class="detail-title">Towpreg Machine for Small-Scale Production</h1>
 
         <p class="lede">
-          A desktop machine that pulls carbon fibre tow through a resin bath and
-          delivers it impregnated at a consistent, repeatable resin content — built
-          so composite test specimens start from a known input.
+          A real client with a real problem: <strong>FiberJoints</strong> could not buy the
+          material they needed, because every supplier's minimum order dwarfed their annual
+          use. So we designed them a machine to make it themselves — at roughly half the
+          price per metre.
         </p>
 
         <div class="detail-actions">
+          <a href="../contact.html" class="btn btn--primary">Request the report</a>
           <a href="../projects.html" class="btn btn--ghost">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="19" y1="12" x2="5" y2="12" /><polyline points="12 19 5 12 12 5" />
             </svg>
             All projects
           </a>
-          <a href="../contact.html" class="btn btn--ghost">Request the report</a>
         </div>
       </header>
 
       <dl class="detail-spec">
         <div><dt>Semester</dt><dd>03</dd></div>
-        <div><dt>Institution</dt><dd>Aalborg Univ.</dd></div>
-        <div><dt>Method</dt><dd>AAU PBL</dd></div>
-        <div><dt>Discipline</dt><dd>Mechanical</dd></div>
-        <div><dt>Outcome</dt><dd>Prototype</dd></div>
+        <div><dt>Period</dt><dd>Sep–Dec 2025</dd></div>
+        <div><dt>Client</dt><dd>FiberJoints</dd></div>
+        <div><dt>Group</dt><dd>3.220 &middot; 5 people</dd></div>
+        <div><dt>Report</dt><dd>136 pages</dd></div>
       </dl>
 
       <div class="detail-layout">
 
         <nav class="detail-toc" aria-label="On this page">
           <a href="#brief">Brief</a>
-          <a href="#approach">Approach</a>
+          <a href="#process">Process</a>
+          <a href="#design">The machine</a>
           <a href="#engineering">Engineering</a>
-          <a href="#outcome">Outcome</a>
+          <a href="#results">Results</a>
         </nav>
 
         <div class="detail-body">
@@ -107,53 +109,90 @@
             <h2>Brief</h2>
             <div class="prose">
               <p>
-                Towpreg is carbon fibre tow that has already been impregnated with
-                resin before it is laid up. If the resin content varies along the tow,
-                every specimen made from it varies too — and any test result becomes a
-                measurement of the impregnation process rather than of the material.
+                <strong>Towpreg</strong> is carbon fibre tow pre-impregnated with resin before
+                layup. It is normally made on capital-heavy industrial lines, which sets a
+                minimum order quantity — and that quantity is a wall for anyone who needs a
+                small amount.
               </p>
               <p>
-                The project was to design and prototype a <strong>desktop-scale
-                machine</strong> that impregnates carbon fibre tow consistently enough
-                to be used as a controlled input for composite manufacturing testing.
+                FiberJoints, a small Danish company producing carbon fibre patches for
+                composite applications, sat squarely behind that wall: they could not source
+                towpreg because every supplier's minimum order far exceeded what they use.
+                The project, run in direct collaboration with the company, was to design a
+                compact, low-capital machine that lets them impregnate their own.
               </p>
             </div>
 
-            <!-- TODO: fill in — add photographs or CAD renders of the machine to
-                 src/assets/images/ (suggested: MP3-machine.jpg, MP3-guiding.jpg)
-                 and insert them as .detail-figure blocks here. This page currently
-                 has no images, which is the single biggest thing holding it back. -->
+            <h3>Problem statement</h3>
+            <div class="prose">
+              <p>
+                How can a towpreg machine be designed that saturates carbon fibre with epoxy
+                to FiberJoints' requirements — at low startup cost, with minimal labour time,
+                and producing at least <strong>2,500 m of towpreg per 8-hour shift</strong>?
+              </p>
+            </div>
           </section>
 
-          <section id="approach">
-            <h2>Approach</h2>
-
-            <h3>Uniform resin distribution</h3>
+          <section id="process">
+            <h2>Process</h2>
             <div class="prose">
               <p>
-                The central design problem was getting the same amount of resin onto
-                every length of tow. Too little and the fibres are dry; too much and the
-                specimen is resin-rich and weak for its weight. The machine had to hold
-                that ratio steady while the tow moved through it.
+                Requirements and wishes were established in dialogue with FiberJoints, then
+                taken through a structured concept development sequence rather than jumping
+                to a favourite idea.
               </p>
             </div>
 
-            <h3>Fibre guiding system</h3>
+            <ul class="bullets">
+              <li><span><strong>Function tree.</strong> Every element a working towpreg machine needs was mapped and its requirements analysed.</span></li>
+              <li><span><strong>Morphological chart.</strong> Each sub-function was brainstormed separately, then recombined across the chart into candidate concepts.</span></li>
+              <li><span><strong>Pugh matrix</strong>, weighted from a <strong>House of Quality</strong>, to select between them on the criteria the client actually cared about.</span></li>
+              <li><span><strong>Three design iterations</strong>, each driven by the calculations rather than by taste — bearings added, profiles changed, parts redesigned for manufacturability.</span></li>
+            </ul>
+
+            <p class="prose" style="margin-top: var(--space-3);">
+              The machine had to hold a dry carbon fibre spool, keep the fibre under constant
+              tension, saturate it with epoxy, remove the excess, allow the epoxy to be heated,
+              wind the impregnated tow back up, and keep the saturated strands from touching
+              each other.
+            </p>
+          </section>
+
+          <section id="design">
+            <h2>The machine</h2>
+
+            <h3>Impregnation and scraping</h3>
             <div class="prose">
               <p>
-                Carbon tow is a flat bundle of unbonded filaments and it will spread,
-                twist or snag given the chance. A dedicated <strong>guiding
-                system</strong> was designed to keep the tow flat, aligned and under
-                controlled tension from spool to output.
+                Tow passes over a dip wheel through the epoxy bath, then through a
+                <strong>scraper</strong> that strips the excess. Getting that scraper right was
+                the core of the design: the resin-to-fibre ratio is set by how much epoxy the
+                scraper leaves behind, so it determines whether the output meets the quality
+                specification at all.
+              </p>
+              <p>
+                The final design pulls the fibre through the <em>centre</em> of the scraper,
+                with the holder lockable at a chosen angle and room for two rubber scrapers —
+                so scraping force can be increased if needed and worn scrapers swapped out
+                easily. The dip wheel was redesigned for simpler manufacture in either PETG
+                or steel: PETG parts submerged in epoxy are cheap to replace, steel ones can
+                be cleaned.
               </p>
             </div>
 
-            <h3>Desktop scale</h3>
+            <h3>Tensioning and winding</h3>
             <div class="prose">
               <p>
-                Keeping the machine to desktop size meant it could sit in a university
-                workshop and be used for testing without dedicated floor space or
-                industrial services — a constraint that drove the layout throughout.
+                Every rotating component ended up on <strong>two UCP205 flange bearings</strong>
+                rather than one — the calculations showed a single bearing would exceed its
+                fatigue strength over the machine's intended life. The frame's vertical
+                aluminium profiles were changed to double-slot to make room for the second
+                bearing and larger angle brackets.
+              </p>
+              <p>
+                The take-up spool housing was sized to 170 mm against a calculated final spool
+                diameter of about 161 mm, leaving roughly one and a half extra layers of margin
+                for the uncertainty in how many turns each layer really contains.
               </p>
             </div>
           </section>
@@ -161,33 +200,76 @@
           <section id="engineering">
             <h2>Engineering</h2>
             <ul class="bullets">
-              <li><span><strong>Machine design.</strong> Full mechanism and frame designed in SolidWorks, from spool mount through resin bath and guiding to take-up.</span></li>
-              <li><span><strong>Composite materials.</strong> Working knowledge of carbon fibre tow behaviour, resin systems, and what governs fibre-volume fraction in the finished part.</span></li>
-              <li><span><strong>Tension and alignment.</strong> Guiding geometry designed to keep the tow flat and consistently tensioned through the wet section.</span></li>
-              <li><span><strong>Prototyping.</strong> Built and iterated as a physical machine rather than left as a CAD model.</span></li>
+              <li><span><strong>Lab trials.</strong> The impregnation process was tested in a laboratory to find the right saturation and the correct weight distribution between fibre and resin, with epoxy casting, grinding and microscopy of the test pieces.</span></li>
+              <li><span><strong>Tension testing.</strong> A separate experiment characterised the tension behaviour of the tow through the machine.</span></li>
+              <li><span><strong>Motor dimensioning</strong> against the dynamic loads of a continuously moving line.</span></li>
+              <li><span><strong>Strength calculations, finite element analysis and material fatigue</strong> across the structure.</span></li>
+              <li><span><strong>Full manufacturing package</strong> — working drawings, assembly drawings, bill of materials and assembly instructions.</span></li>
+              <li><span><strong>Life cycle cost analysis</strong> covering capital, operating and maintenance costs.</span></li>
+              <li><span><strong>Risk assessment, safety and legislation</strong>, including the Danish working environment rules for handling epoxy and isocyanate products.</span></li>
             </ul>
-
-            <!-- TODO: fill in — add measured results from the report (achieved resin
-                 content and its variation, throughput/line speed, tow sizes handled)
-                 as a .result-grid here. -->
           </section>
 
-          <section id="outcome">
-            <h2>Outcome</h2>
+          <section id="results">
+            <h2>Results</h2>
+
+            <div class="result-grid">
+              <div class="result-card">
+                <p class="result-card__value">0.74<span style="font-size: var(--t-sm);"> kr/m</span></p>
+                <span class="result-card__label">Produced cost per metre</span>
+              </div>
+              <div class="result-card">
+                <p class="result-card__value">1.30<span style="font-size: var(--t-sm);"> kr/m</span></p>
+                <span class="result-card__label">Market purchase price</span>
+              </div>
+              <div class="result-card">
+                <p class="result-card__value">~43<span style="font-size: var(--t-sm);">%</span></p>
+                <span class="result-card__label">Cost reduction</span>
+              </div>
+              <div class="result-card">
+                <p class="result-card__value">2,500<span style="font-size: var(--t-sm);"> m</span></p>
+                <span class="result-card__label">Target output per 8 h</span>
+              </div>
+            </div>
+
+            <div class="prose" style="margin-top: var(--space-4);">
+              <p>
+                The impregnation trials showed the machine's method of removing excess epoxy is
+                sufficient to produce towpreg that meets the quality requirement, and the
+                dimensioning and strength calculations put every selected component inside
+                acceptable load levels for FiberJoints' use.
+              </p>
+              <p>
+                The cost analysis found the machine could produce towpreg at roughly
+                <strong>0.74 kr per metre</strong> against a purchase price of about
+                <strong>1.30 kr per metre</strong> — and that capital cost has relatively
+                limited influence on the per-metre figure once spread across the machine's
+                lifetime and output.
+              </p>
+            </div>
+
+            <h3>Honest limitations</h3>
             <div class="prose">
               <p>
-                A working desktop towpreg machine that produces impregnated carbon fibre
-                tow for composite manufacturing testing, with the guiding system and
-                resin distribution as the designed core of the build.
+                The trials used a limited number of samples, and no mechanical or material
+                testing was performed on the finished towpreg. Those tests would be needed to
+                document material quality properly, and longer-run operation would be needed
+                before the operating and maintenance costs are more than a qualified estimate.
+                The cost figures should be read as estimates, not measurements.
               </p>
             </div>
 
             <h3>What I took from it</h3>
             <ul class="bullets">
-              <li><span>Designing for process consistency, where the output is a repeatable material rather than a single part.</span></li>
-              <li><span>Handling a material that actively resists being handled — fibre alignment, tension and spreading.</span></li>
-              <li><span>Taking a machine from concept to a physical prototype that other people can run.</span></li>
+              <li><span>Designing to a external client's constraints — cost, labour time and throughput — rather than to an academic brief.</span></li>
+              <li><span>Letting a structured selection process pick the concept, then letting the calculations drive each iteration.</span></li>
+              <li><span>Costing a machine over its life cycle, and being able to state the number that actually decides whether it gets built.</span></li>
             </ul>
+
+            <!-- TODO: fill in — add photographs or CAD renders of the machine and of the
+                 impregnated tow to src/assets/images/ (e.g. MP3-machine.jpg,
+                 MP3-scraper.jpg) and insert them as .detail-figure blocks. The MP3_FINAL.pdf
+                 in PDFs/ has usable figures on the design-iteration pages. -->
           </section>
 
         </div>
@@ -198,9 +280,9 @@
           <span class="detail-nav__dir">Previous</span>
           <span class="detail-nav__title">Residential Trash Compactor</span>
         </a>
-        <a href="portfolio-site.html">
+        <a href="plastic-sorting-machine.html">
           <span class="detail-nav__dir">Next</span>
-          <span class="detail-nav__title">Engineering Portfolio Website</span>
+          <span class="detail-nav__title">Plastic Sorting Machine</span>
         </a>
       </nav>
 
@@ -213,7 +295,7 @@
       <div class="footer__grid">
         <div>
           <p class="footer__name">Julian Zachar-Fink</p>
-          <p class="footer__role">Mechanical Engineering student at Aalborg University, working through the Problem Based Learning model.</p>
+          <p class="footer__role">B.Sc. student in Mechanical and Manufacturing Engineering at Aalborg University, working through the Problem Based Learning model.</p>
         </div>
         <div>
           <p class="footer__col-title">Site</p>
@@ -229,13 +311,13 @@
           <div class="footer__links">
             <a href="https://www.linkedin.com/in/julian-zachar-fink-5574672b9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://github.com/julianklunker" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="mailto:Julianzf03@gmail.com">Julianzf03@gmail.com</a>
+            <a href="mailto:julianzf03@gmail.com">julianzf03@gmail.com</a>
           </div>
         </div>
       </div>
       <div class="footer__base">
         <p class="mono">&copy; 2026 Julian Zachar-Fink</p>
-        <p class="mono">Aalborg, Denmark</p>
+        <p class="mono">North Jutland, Denmark</p>
       </div>
     </div>
   </footer>
