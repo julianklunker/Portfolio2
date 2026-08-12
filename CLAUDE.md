@@ -157,9 +157,12 @@ Search the repo for `TODO: fill in` — each one names what is needed. Current i
 - **Live domain** — canonical URLs, Open Graph `og:url`/`og:image`, and the sitemap
   line in `robots.txt` are all commented out pending the real domain.
 - **Certificate images** — `cert-aau-prolab.jpg`, `cert-scrum-psm1.jpg`,
-  `cert-ida-leadership.jpg` are referenced but not in the repo.
-- **Trash compactor report PDF** — lost to the LFS problem above; needs re-supplying.
-- **Towpreg machine images** — the detail page has no figures.
+  `cert-ida-leadership.jpg` are referenced but not in the repo. They degrade to a
+  styled placeholder, so nothing is broken.
 - **CS50P** — the detail page doesn't say what the application actually does.
-- **Project result figures** — the detail pages have `.result-grid` markup ready for
-  real measured numbers (compaction force, resin content, etc.).
+- **AMU certificate date** — not on the CV.
+- **MP-01 catcher render** and **MP-03 microscopy images** — the report copies were
+  too low-resolution to extract cleanly.
+
+Resolved: the trash compactor report is back (recompressed 50 MB → 7.4 MB and
+committed normally, not through LFS). MP-01/MP-03/MP-04 all have figures.

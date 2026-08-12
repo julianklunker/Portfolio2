@@ -568,6 +568,10 @@
   margin-top: var(--space-4);
 }
 
+/* Format / length / size line under a download button, so nobody
+   clicks a multi-megabyte PDF without knowing. */
+.file-meta { margin-top: var(--space-2); }
+
 /* Spec panel that runs across the top of a detail page. */
 .detail-spec {
   display: grid;
