@@ -67,6 +67,19 @@ p { text-wrap: pretty; }
   color: var(--c-on-accent);
 }
 
+/* Inline code — mono is already the data typeface, so this only needs
+   to separate the token from the prose around it. */
+code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  padding: 2px 6px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--c-rule);
+  border-radius: var(--r-xs);
+  color: var(--c-ink);
+  white-space: nowrap;
+}
+
 /* ============================================================
    2. FOCUS
    The old site had no focus styles at all — with underlines
