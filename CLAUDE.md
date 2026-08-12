@@ -43,9 +43,12 @@ src/
   404.html              ← real 404 (uses absolute /paths)
   favicon.svg
   robots.txt
+  sitemap.xml
   project/              ← one detail page per project
+    drone-launch-system.html
     trash-compactor.html
     towpreg-machine.html
+    plastic-sorting-machine.html
     cs50p-final.html
     portfolio-site.html
   styles/
@@ -150,13 +153,18 @@ silent homepage with an HTTP 200.
 - Explain *what* changed and *why* in a couple of lines. Skip the essay.
 - Don't mark work done if something is broken.
 
+## Live site
+
+**https://julianzacharfink.com** — also served, unredirected, at
+`julianzacharfink.netlify.app`. Every page carries a `rel=canonical` pointing at the
+apex domain in its `.html` form, matching the site's internal links, because both
+hosts and both URL forms return 200. `sitemap.xml` and `robots.txt` are generated
+against that same origin; regenerate them if the domain ever changes.
+
 ## Outstanding TODOs
 
 Search the repo for `TODO: fill in` — each one names what is needed. Current items:
 
-The live site is **https://julianzacharfink.com** (also served, unredirected, at
-`julianzacharfink.netlify.app`). Canonical tags point every page at the apex domain
-in its `.html` form, matching the site's internal links.
 - **Certificate images** — `cert-aau-prolab.jpg`, `cert-scrum-psm1.jpg`,
   `cert-ida-leadership.jpg` are referenced but not in the repo. They degrade to a
   styled placeholder, so nothing is broken.
