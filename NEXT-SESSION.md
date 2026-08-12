@@ -41,6 +41,10 @@ page now carries a real image.
 **Report download** — MP-02 report restored, recompressed 50.2 MB → 7.4 MB,
 committed as a normal blob (verified: starts `%PDF-1.3`, not an LFS pointer).
 
+**Share card** — `og-cover.jpg` (1200x630) rendered in the site's own design
+language and wired into all 11 content pages. Currently a root-relative URL; make
+it absolute once the domain is set.
+
 **Verified** — zero broken internal links (bar the three cert images below), zero
 broken anchors, every external link resolves, one `<h1>` per page, all images have
 alt + dimensions, and **zero horizontal overflow at 375px on all 12 pages**.
@@ -73,7 +77,6 @@ alt + dimensions, and **zero horizontal overflow at 375px on all 12 pages**.
   They were never on the old site, and they carry his group members' names, so
   that's his call — the compression script pattern is in commit `a23b0a6` if he
   says yes.
-- An OG share image would help; nothing renders when the site is linked.
 
 ## Before pushing
 
