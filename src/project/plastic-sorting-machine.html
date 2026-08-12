@@ -123,6 +123,16 @@
                 prototype as a test rig for finding the practical problems the approach runs into.
               </p>
             </div>
+
+            <figure class="detail-figure">
+              <img
+                src="../assets/images/mp4-machine.jpg"
+                alt="The G.O.O.N.E.R machine: an aluminium profile frame carrying two delta robots above a conveyor belt, with a control cabinet, signal tower and operator terminal"
+                width="1024" height="768" loading="lazy" decoding="async"
+                data-fallback="Figure on file"
+              />
+              <figcaption>Fig. 01 — G.O.O.N.E.R, assembled</figcaption>
+            </figure>
           </section>
 
           <section id="how">
@@ -204,11 +214,30 @@
             <h2>Results</h2>
             <div class="prose">
               <p>
-                The prototype sorted plastics correctly by type — PET, PE and PP among them.
-                Material is fed onto the conveyor, scanned by the hyperspectral camera,
-                classified, and picked into the correct container by a robot arm. Absorption
-                lines identified in the captured spectra confirmed the camera can detect the
-                additives present in a plastic as well as the polymer itself.
+                The prototype sorted plastics correctly by type — <strong>PET, PLA and
+                PE</strong> among them. Material is fed onto the conveyor, scanned by the
+                hyperspectral camera, classified, and picked into the correct container by a
+                robot arm. Absorption lines identified in the captured spectra confirmed the
+                camera can detect the additives present in a plastic as well as the polymer
+                itself.
+              </p>
+            </div>
+
+            <figure class="detail-figure">
+              <img
+                src="../assets/images/mp4-classification.jpg"
+                alt="Top: the raw hyperspectral scan, in which four plastic samples are near-indistinguishable greys. Bottom: the classifier output, with each sample filled in yellow for PET, magenta for PLA and blue for PE"
+                width="1400" height="862" loading="lazy" decoding="async"
+                data-fallback="Figure on file"
+              />
+              <figcaption>Fig. 02 — Raw scan (top) against classifier output (bottom)</figcaption>
+            </figure>
+
+            <div class="prose" style="margin-top: var(--space-3);">
+              <p>
+                The comparison is the whole argument for the approach: in the raw scan the
+                four samples are near-identical greys that no colour camera could separate.
+                In the classified output each one is resolved to a specific polymer.
               </p>
             </div>
 
@@ -235,9 +264,11 @@
             <div class="prose">
               <p>
                 The camera mount was simulated by finite element analysis using strength data
-                measured in a tensile test, with a convergence analysis to confirm the mesh had
-                settled. It carries the camera with a <strong>safety factor of 4</strong> — and
-                that figure was calculated using a camera mass higher than the real one.
+                measured in a tensile test. A convergence analysis across mesh sizes returned a
+                constant <strong>10.44 MPa</strong>, confirming the result was a property of the
+                part rather than of the mesh. The mount carries the camera with a
+                <strong>safety factor of 4</strong> — and that figure was calculated using a
+                camera mass higher than the real one.
               </p>
             </div>
 
